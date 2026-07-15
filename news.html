@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+  <meta name="description" content="Latest news, events, and initiatives from the Kenya Cervical Cancer Trust. Stay updated on our fight against cervical cancer in Kenya." />
+  <meta name="keywords" content="cervical cancer news, Kenya, trust, screening, vaccination, events, media" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="News & Initiatives – Kenya Cervical Cancer Trust" />
+  <meta property="og:description" content="Read about our recent achievements, upcoming events, and stories from the women we serve." />
+  <meta property="og:url" content="https://www.kenyacervicalcancertrust.org/news.html" />
+
+  <title>News & Initiatives – Kenya Cervical Cancer Trust</title>
+
+  <!-- Bootstrap CSS from CDN -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" />
+  <!-- Font Awesome from CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --kc-purple: #62327c;
+      --kc-teal: #327b83;
+      --kc-light: #f9f5fc;
+      --kc-dark: #1a1a2e;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #fff;
+      color: #333;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+    .navbar {
+      background: rgba(255, 255, 255, 0.97);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      padding: 15px 0;
+      transition: all 0.3s;
+    }
+    .navbar-brand {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--kc-purple) !important;
+    }
+    .nav-link {
+      color: var(--kc-dark) !important;
+      font-weight: 600;
+      margin: 0 10px;
+      transition: color 0.3s;
+      font-size: 0.95rem;
+    }
+    .nav-link:hover { color: var(--kc-teal) !important; }
+    .btn-donate {
+      background: var(--kc-purple);
+      color: #fff !important;
+      border-radius: 30px;
+      padding: 10px 25px;
+      font-weight: 700;
+      transition: background 0.3s;
+    }
+    .btn-donate:hover { background: var(--kc-teal); }
+
+    .page-header {
+      background: linear-gradient(135deg, rgba(98,50,124,0.9) 0%, rgba(50,123,131,0.85) 100%), #62327c;
+      padding: 120px 0 70px;
+      color: #fff;
+      text-align: center;
+      margin-top: 60px;
+    }
+    .page-header h1 { font-weight: 700; font-size: 3rem; }
+    .page-header p { font-size: 1.2rem; }
+
+    section { padding: 80px 0; }
+    .section-title { text-align: center; margin-bottom: 60px; }
+    .section-title h2 {
+      font-weight: 700; font-size: 2.5rem; color: var(--kc-dark);
+      position: relative; display: inline-block;
+    }
+    .section-title h2:after {
+      content: ''; display: block; width: 80px; height: 4px;
+      background: var(--kc-teal); margin: 15px auto 0;
+    }
+    .section-title p { color: #666; margin-top: 15px; font-size: 1.1rem; }
+
+    .article-card {
+      background: #fff;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+      margin-bottom: 30px;
+      transition: transform 0.3s;
+      height: 100%;
+    }
+    .article-card:hover { transform: translateY(-5px); }
+    .article-card-img {
+      width: 100%;
+      height: 220px;
+      background: linear-gradient(135deg, #62327c, #327b83);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 14px;
+      text-align: center;
+      padding: 20px;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    .article-content {
+      padding: 25px;
+    }
+    .article-date {
+      font-size: 0.85rem;
+      color: #999;
+      margin-bottom: 8px;
+    }
+    .article-content h5 {
+      font-weight: 700;
+      color: var(--kc-purple);
+      margin-bottom: 12px;
+      font-size: 1.1rem;
+    }
+    .article-content p {
+      color: #555;
+      line-height: 1.7;
+      font-size: 0.95rem;
+    }
+    .btn-outline-teal {
+      border: 2px solid var(--kc-teal);
+      color: var(--kc-teal);
+      border-radius: 30px;
+      padding: 8px 25px;
+      font-weight: 600;
+      transition: all 0.3s;
+      display: inline-block;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    .btn-outline-teal:hover {
+      background: var(--kc-teal);
+      color: #fff;
+      text-decoration: none;
+    }
+    .btn-outline-purple {
+      border: 2px solid var(--kc-purple);
+      color: var(--kc-purple);
+      border-radius: 30px;
+      padding: 10px 30px;
+      font-weight: 600;
+      transition: all 0.3s;
+      display: inline-block;
+      text-decoration: none;
+    }
+    .btn-outline-purple:hover { 
+      background: var(--kc-purple); 
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .initiative-box {
+      padding: 30px;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+      height: 100%;
+    }
+
+    .newsletter-box {
+      background: var(--kc-light);
+      border-radius: 20px;
+      padding: 50px;
+      text-align: center;
+    }
+    .newsletter-box input {
+      border-radius: 30px;
+      padding: 12px 20px;
+      border: 1px solid #ddd;
+      min-width: 300px;
+      margin-right: 10px;
+      font-family: 'Poppins', sans-serif;
+    }
+    .newsletter-box button {
+      background: var(--kc-purple);
+      color: #fff;
+      border-radius: 30px;
+      padding: 12px 30px;
+      font-weight: 600;
+      border: none;
+      transition: background 0.3s;
+      cursor: pointer;
+      font-family: 'Poppins', sans-serif;
+    }
+    .newsletter-box button:hover { background: var(--kc-teal); }
+
+    footer {
+      background: var(--kc-dark);
+      color: #ccc;
+      padding: 60px 0 20px;
+      margin-top: 40px;
+    }
+    footer h5 { color: #fff; font-weight: 700; margin-bottom: 25px; }
+    footer a { color: #ccc; text-decoration: none; }
+    footer a:hover { color: var(--kc-teal); }
+    .footer-logo { font-size: 1.8rem; font-weight: 700; color: #fff; }
+    .footer-links li { list-style: none; margin-bottom: 10px; }
+    .social-icons a {
+      display: inline-block;
+      width: 40px;
+      height: 40px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 50%;
+      text-align: center;
+      line-height: 40px;
+      margin-right: 8px;
+      transition: background 0.3s;
+      color: #fff;
+      text-decoration: none;
+    }
+    .social-icons a:hover { background: var(--kc-teal); }
+
+    .rounded-3 {
+      border-radius: 15px;
+    }
+    .shadow-sm {
+      box-shadow: 0 5px 20px rgba(0,0,0,0.05) !important;
+    }
+
+    /* Loading spinner */
+    .spinner {
+      width: 50px;
+      height: 50px;
+      border: 5px solid #f3f3f3;
+      border-top: 5px solid var(--kc-purple);
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+      margin: 40px auto;
+    }
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    @media (max-width: 768px) {
+      .page-header h1 { font-size: 2.2rem; }
+      .page-header { margin-top: 50px; padding: 80px 0 50px; }
+      .newsletter-box { padding: 30px 15px; }
+      .newsletter-box input { min-width: 100%; margin-bottom: 15px; margin-right: 0; }
+      .nav-link { margin: 5px 0; }
+      section { padding: 60px 0; }
+    }
+    /* ── Hamburger Icon Color ── */
+.navbar-toggler {
+  border: 2px solid var(--kc-teal) !important;
+  padding: 8px 10px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+.navbar-toggler:hover {
+  background: var(--kc-light);
+}
+
+/* Custom hamburger icon lines */
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30' viewBox='0 0 30 30'%3e%3cpath stroke='%23327b83' stroke-linecap='round' stroke-miterlimit='10' stroke-width='3' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+/* ── Mobile Menu Dropdown Styling ── */
+@media (max-width: 991px) {
+  .navbar-collapse {
+    background: linear-gradient(135deg, rgba(98,50,124,0.97) 0%, rgba(50,123,131,0.95) 100%);
+    border-radius: 0 0 20px 20px;
+    padding: 20px;
+    margin-top: 10px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  }
+
+  /* White text for all nav links on mobile */
+  .navbar-collapse .nav-link {
+    color: #fff !important;
+    font-size: 1.05rem;
+    padding: 10px 15px !important;
+    border-radius: 10px;
+    transition: background 0.3s;
+  }
+  .navbar-collapse .nav-link:hover {
+    background: rgba(255,255,255,0.15);
+    color: #fff !important;
+  }
+
+  /* Dropdown toggles */
+  .navbar-collapse .dropdown-toggle {
+    color: #fff !important;
+  }
+
+  /* Dropdown menus on mobile */
+  .navbar-collapse .dropdown-menu {
+    background: rgba(255,255,255,0.1);
+    border: none;
+    border-radius: 10px;
+    padding: 8px 0;
+    margin-left: 10px;
+    backdrop-filter: blur(4px);
+  }
+  .navbar-collapse .dropdown-item {
+    color: #fff !important;
+    padding: 8px 20px;
+    font-weight: 500;
+  }
+  .navbar-collapse .dropdown-item:hover {
+    background: rgba(255,255,255,0.2);
+    color: #fff !important;
+  }
+
+  /* Donate button on mobile */
+  .navbar-nav .btn-donate {
+    background: #fff;
+    color: var(--kc-purple) !important;
+    margin-top: 10px;
+    text-align: center;
+    display: block;
+    font-weight: 700;
+  }
+  .navbar-nav .btn-donate:hover {
+    background: #f0e6f5;
+    color: var(--kc-purple) !important;
+  }
+
+  /* Active nav link */
+  .navbar-collapse .nav-link.active,
+  .navbar-collapse .nav-item.active .nav-link {
+    background: rgba(255,255,255,0.2);
+    font-weight: 700;
+  }
+}
+
+/* ── Desktop Dropdown Hover ── */
+@media (min-width: 992px) {
+  .dropdown-menu {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 10px 0;
+    margin-top: 10px;
+    background: #fff;
+  }
+  .dropdown-item {
+    padding: 8px 25px;
+    font-weight: 500;
+    transition: all 0.2s;
+  }
+  .dropdown-item:hover {
+    background: var(--kc-light);
+    color: var(--kc-purple);
+  }
+}
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/kcct-logo.png" alt="KCCT" style="height: 50px;">
+      </a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto align-items-center">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+  
+          <!-- About Us Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              About
+            </a>
+            <div class="dropdown-menu" aria-labelledby="aboutDropdown">
+              <a class="dropdown-item" href="about.html">About Us</a>
+              <a class="dropdown-item" href="about.html#reports">Annual Reports</a>
+              <a class="dropdown-item" href="about.html#financials">Audited Financials</a>
+              <a class="dropdown-item" href="about.html#governance">Governance</a>
+            </div>
+          </li>
+  
+          <!-- Our Work Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="workDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              Our Work
+            </a>
+            <div class="dropdown-menu" aria-labelledby="workDropdown">
+              <a class="dropdown-item" href="programs.html">All Programmes</a>
+              <a class="dropdown-item" href="impact.html">Impact & Stats</a>
+              <a class="dropdown-item" href="patient-advocacy.html">Patient Advocacy</a>
+            </div>
+          </li>
+  
+          <!-- Get Involved Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="involvedDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              Get Involved
+            </a>
+            <div class="dropdown-menu" aria-labelledby="involvedDropdown">
+              <a class="dropdown-item" href="donate.html">Donate</a>
+              <a class="dropdown-item" href="partners.html">Partners</a>
+              <a class="dropdown-item" href="contact.html#volunteer">Volunteer</a>
+            </div>
+          </li>
+  
+          <!-- Media Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="mediaDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              Media
+            </a>
+            <div class="dropdown-menu" aria-labelledby="mediaDropdown">
+              <a class="dropdown-item" href="news.html">News & Initiatives</a>
+              <a class="dropdown-item" href="medical-info.html">Medical Info</a>
+              <a class="dropdown-item" href="gallery.html">Gallery <span class="badge badge-pill ml-1" style="background:var(--kc-teal); font-size:0.65rem;">Soon</span></a>
+            </div>
+          </li>
+  
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+  
+          <li class="nav-item ml-2">
+            <a class="btn btn-donate" href="donate.html">Donate</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- PAGE HEADER -->
+  <div class="page-header" data-aos="fade-in">
+    <div class="container">
+      <h1>News & Initiatives</h1>
+      <p class="lead">Stories from the field, updates on our work, and announcements of what's coming next.</p>
+    </div>
+  </div>
+
+  <!-- FEATURED STORY (Big card) -->
+  <section data-aos="fade-up">
+    <div class="container">
+      <div class="article-card" style="max-width: 800px; margin: 0 auto 40px;">
+        <div class="article-card-img">
+          📸 HPV Vaccination Drive in Meru
+        </div>
+        <div class="article-content">
+          <span class="article-date">July 5, 2026</span>
+          <h5>20,000 Girls Vaccinated in Meru County HPV Drive</h5>
+          <p>In partnership with the County Government of Meru and Guardian Hospital, our teams reached 42 schools over one week. For many of these girls, this was their first interaction with the health system. "I didn't know there was a vaccine that could stop cancer," said one mother. Read how this massive effort came together and what it means for Meru's cervical cancer statistics.</p>
+          <a href="#" class="btn-outline-teal">Read Full Story</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALL NEWS / ARTICLES GRID – NOW DYNAMIC -->
+  <section style="background: #f9f5fc;" data-aos="fade-up" id="latest-updates-section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Latest Updates</h2>
+        <p>Real‑time cervical cancer news from Kenya and around the world.</p>
+      </div>
+      <!-- Loading spinner -->
+      <div id="news-loading" class="text-center" style="display:none;">
+        <div class="spinner"></div>
+        <p>Loading latest articles...</p>
+      </div>
+      <!-- Grid for articles -->
+      <div id="news-grid" class="row">
+        <!-- Dynamic articles inserted here -->
+      </div>
+      <!-- Fallback static content (hidden by default) -->
+      <div id="fallback-news" class="row" style="display:none;">
+        <div class="col-md-6 col-lg-4">
+          <div class="article-card">
+            <div class="article-card-img">🏥 Screening Camp</div>
+            <div class="article-content">
+              <span class="article-date">June 28, 2026</span>
+              <h5>Remote Baringo Village Sees First-Ever Cervical Screening Camp</h5>
+              <p>Over 400 women turned up in Chepkalacha, a village accessible only by motorbike. Three precancerous lesions were treated on-site.</p>
+              <a href="#" class="btn-outline-teal">Read more</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="article-card">
+            <div class="article-card-img">👩‍⚕️ Nurse Training</div>
+            <div class="article-content">
+              <span class="article-date">June 18, 2026</span>
+              <h5>150 Nurses Trained on Cryotherapy in Kisumu</h5>
+              <p>A five-day hands-on mentorship left nurses confident in treating precancerous lesions. The ripple effect will benefit thousands.</p>
+              <a href="#" class="btn-outline-teal">Read more</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="article-card">
+            <div class="article-card-img">🎤 Conference Presentation</div>
+            <div class="article-content">
+              <span class="article-date">June 10, 2026</span>
+              <h5>KCCT Presents at East Africa Cancer Symposium</h5>
+              <p>Our Medical Director shared results from our community navigation model. The abstract was selected as one of the top five impact papers.</p>
+              <a href="#" class="btn-outline-teal">Read more</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="article-card">
+            <div class="article-card-img">💰 Campaign Update</div>
+            <div class="article-content">
+              <span class="article-date">May 30, 2026</span>
+              <h5>Mchanga Campaign Hits KSh 2.8 Million – Keep Pushing!</h5>
+              <p>We're 28% to our goal of screening 50,000 more women. Meet some of the recent donors who are making it possible.</p>
+              <a href="#" class="btn-outline-teal">Read more</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="article-card">
+            <div class="article-card-img">🤝 Advocacy Win</div>
+            <div class="article-content">
+              <span class="article-date">May 15, 2026</span>
+              <h5>County Governments Commit to Integrating Screening into Primary Care</h5>
+              <p>After a policy dialogue in Nairobi, three counties pledged to include VIA screening in their annual work plans – a huge policy win.</p>
+              <a href="#" class="btn-outline-teal">Read more</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="article-card">
+            <div class="article-card-img">👥 Community Dialogue</div>
+            <div class="article-content">
+              <span class="article-date">April 22, 2026</span>
+              <h5>Community Dialogue in Kakamega Draws 500 Participants</h5>
+              <p>Myths were busted, questions answered, and 200 women booked immediate screening. "I never knew it was free," said one attendee.</p>
+              <a href="#" class="btn-outline-teal">Read more</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INITIATIVES SECTION -->
+  <section data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>Our Initiatives</h2>
+        <p>Ongoing and upcoming projects that need your support or attention.</p>
+      </div>
+      <div class="row">
+        <div class="col-md-6 mb-4" data-aos="fade-right">
+          <div class="initiative-box">
+            <div class="d-flex align-items-center mb-3">
+              <i class="fa fa-bullhorn fa-2x mr-3" style="color:var(--kc-purple);"></i>
+              <h5 class="mb-0">Cervical Cancer Awareness Month (January 2027)</h5>
+            </div>
+            <p>Planning is underway for our largest ever awareness campaign. We aim to screen 10,000 women across five counties in one month. Partners and volunteers are needed – get in touch to be part of it.</p>
+            <a href="#" class="btn-outline-teal btn-sm">Volunteer</a>
+          </div>
+        </div>
+        <div class="col-md-6 mb-4" data-aos="fade-left">
+          <div class="initiative-box">
+            <div class="d-flex align-items-center mb-3">
+              <i class="fa fa-heart fa-2x mr-3" style="color:var(--kc-purple);"></i>
+              <h5 class="mb-0">Survivors' Empowerment Fund</h5>
+            </div>
+            <p>We are launching a fund specifically to help cervical cancer survivors rebuild their livelihoods – from small business grants to vocational training. A pilot will start in Kiambu with 50 women.</p>
+            <a href="#" class="btn-outline-teal btn-sm">Contribute</a>
+          </div>
+        </div>
+        <div class="col-md-6 mb-4" data-aos="fade-right">
+          <div class="initiative-box">
+            <div class="d-flex align-items-center mb-3">
+              <i class="fa fa-truck fa-2x mr-3" style="color:var(--kc-purple);"></i>
+              <h5 class="mb-0">Mobile Clinic Expansion</h5>
+            </div>
+            <p>We are fundraising for a second mobile clinic vehicle to reach nomadic communities in northern Kenya. The estimated cost is KSh 7.5 million. So far, KSh 1.2 million has been raised.</p>
+            <a href="#" class="btn-outline-teal btn-sm">Support the Vehicle Fund</a>
+          </div>
+        </div>
+        <div class="col-md-6 mb-4" data-aos="fade-left">
+          <div class="initiative-box">
+            <div class="d-flex align-items-center mb-3">
+              <i class="fa fa-graduation-cap fa-2x mr-3" style="color:var(--kc-purple);"></i>
+              <h5 class="mb-0">Nurse Mentorship Programme</h5>
+            </div>
+            <p>In September 2026, we will place 20 experienced screening nurses in high-volume health facilities for a 3-month mentorship rotation. The programme builds local capacity and ensures quality.</p>
+            <a href="#" class="btn-outline-teal btn-sm">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IN THE MEDIA -->
+  <section style="background: #eef7f8;" data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>In the Media</h2>
+      </div>
+      <div class="row">
+        <div class="col-md-6 col-lg-3 mb-4" data-aos="zoom-in">
+          <div class="article-card">
+            <div class="article-card-img" style="height: 180px;">📰 Daily Nation</div>
+            <div class="article-content">
+              <span class="article-date">Daily Nation, June 12, 2026</span>
+              <h5>Trust Takes Free Cancer Screening to Remote Villages</h5>
+              <a href="#" class="btn-outline-teal btn-sm">Read Article</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 mb-4" data-aos="zoom-in" data-aos-delay="100">
+          <div class="article-card">
+            <div class="article-card-img" style="height: 180px;">📺 Citizen TV</div>
+            <div class="article-content">
+              <span class="article-date">Citizen TV, May 28, 2026</span>
+              <h5>HPV Vaccine: Why Every Parent Should Listen</h5>
+              <a href="#" class="btn-outline-teal btn-sm">Watch Clip</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 mb-4" data-aos="zoom-in" data-aos-delay="200">
+          <div class="article-card">
+            <div class="article-card-img" style="height: 180px;">📑 The Lancet</div>
+            <div class="article-content">
+              <span class="article-date">The Lancet Global Health, April 2026</span>
+              <h5>Community-Based Screening in Kenya: A Model for Africa</h5>
+              <a href="#" class="btn-outline-teal btn-sm">Read Paper</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 mb-4" data-aos="zoom-in" data-aos-delay="300">
+          <div class="article-card">
+            <div class="article-card-img" style="height: 180px;">🎙️ KBC Radio</div>
+            <div class="article-content">
+              <span class="article-date">KBC Radio, May 5, 2026</span>
+              <h5>Dr. Claudia Mason on the Mission to End Cervical Cancer</h5>
+              <a href="#" class="btn-outline-teal btn-sm">Listen</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STAY CONNECTED / NEWSLETTER -->
+  <section data-aos="fade-up">
+    <div class="container">
+      <div class="newsletter-box">
+        <h2 class="mb-3" style="font-weight:700;">Stay in the Loop</h2>
+        <p class="lead mb-4">Get our quarterly newsletter with updates on screenings, vaccination drives, and stories from the women you're helping. No spam, only impact.</p>
+        <form class="d-inline-block" onsubmit="handleSubscribe(event)">
+          <input type="email" placeholder="Your email address" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <section style="background: linear-gradient(135deg, var(--kc-teal), var(--kc-purple)); color:#fff; text-align:center;" data-aos="zoom-in">
+    <div class="container">
+      <h2>Be Part of the Story</h2>
+      <p class="lead">Your support makes every headline possible. Join us in writing the next chapter.</p>
+      <a href="#" class="btn btn-lg" style="background:#fff; color:var(--kc-purple); border-radius:30px; font-weight:700; margin-right:10px; text-decoration: none;">Donate</a>
+      <a href="#" class="btn btn-lg" style="background:transparent; border:2px solid #fff; color:#fff; border-radius:30px; font-weight:700; text-decoration: none;">Partner With Us</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="#" class="footer-logo">KCCT</a>
+          <p class="mt-3">Kenya Cervical Cancer Trust is a charitable trust dedicated to eliminating cervical cancer in Kenya. Saving women's lives, one screening at a time.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fa fa-facebook"></i></a>
+            <a href="#"><i class="fa fa-twitter"></i></a>
+            <a href="#"><i class="fa fa-linkedin"></i></a>
+            <a href="#"><i class="fa fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="col-md-2 mb-4">
+          <h5>Quick Links</h5>
+          <ul class="footer-links list-unstyled">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Our Work</a></li>
+            <li><a href="#">Impact</a></li>
+            <li><a href="#">Partners</a></li>
+            <li><a href="#">Patient Advocacy</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h5>Transparency</h5>
+          <ul class="footer-links list-unstyled">
+            <li><a href="#">Annual Reports</a></li>
+            <li><a href="#">Audited Financials</a></li>
+            <li><a href="#">Governance</a></li>
+            <li><a href="#">Strategic Plan</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h5>Contact Us</h5>
+          <p><i class="fa fa-map-marker mr-2"></i>Merchant Square Riverside Drive, Block D 5th Floor<br>P.O Box 748-00517, Nairobi</p>
+          <p><i class="fa fa-envelope mr-2"></i>info@kenyacervicalcancertrust.org</p>
+          <p><i class="fa fa-phone mr-2"></i>+254 726 619 362</p>
+        </div>
+      </div>
+      <hr style="border-color: rgba(255,255,255,0.1);">
+      <div class="text-center">
+        <small>© 2026 Kenya Cervical Cancer Trust. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Use</a></small>
+      </div>
+    </div>
+  </footer>
+
+  <!-- jQuery and Bootstrap JS from CDN -->
+  <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 800, once: true });
+
+    // ‼️ Replace with your actual GNews API key
+    const GNEWS_API_KEY = 'df6a2275137030fcfd4631c56c80b6e6';
+
+    function handleSubscribe(event) {
+      event.preventDefault();
+      alert('Thank you for subscribing! We\'ll keep you updated.');
+      event.target.reset();
+    }
+
+    // Fetch live news via CORS proxy
+    async function loadLiveNews() {
+      const grid = document.getElementById('news-grid');
+      const fallback = document.getElementById('fallback-news');
+      const loading = document.getElementById('news-loading');
+
+      // Show loading spinner
+      if (loading) loading.style.display = 'block';
+
+      try {
+        // Use allorigins.win to bypass CORS restrictions
+        const gnewsUrl = `https://gnews.io/api/v4/search?q=cervical%20cancer&lang=en&max=6&apikey=${GNEWS_API_KEY}`;
+        const proxyUrl = `https://api.allorigins.win/raw?url=${encodeURIComponent(gnewsUrl)}`;
+        const response = await fetch(proxyUrl);
+        const data = await response.json();
+
+        // Hide spinner
+        if (loading) loading.style.display = 'none';
+
+        if (data.articles && data.articles.length > 0) {
+          // Remove fallback content
+          if (fallback) fallback.style.display = 'none';
+          grid.innerHTML = '';
+
+          data.articles.forEach((article, index) => {
+            const imageUrl = article.image || '';
+            const publishedDate = new Date(article.publishedAt).toLocaleDateString('en-US', {
+              year: 'numeric',
+              month: 'long',
+              day: 'numeric'
+            });
+            const delay = index * 100;
+
+            const col = document.createElement('div');
+            col.className = 'col-md-6 col-lg-4';
+            col.setAttribute('data-aos', 'fade-up');
+            col.setAttribute('data-aos-delay', delay.toString());
+
+            col.innerHTML = `
+              <div class="article-card">
+                <div class="article-card-img" style="${imageUrl ? `background-image: url('${imageUrl}');` : ''}">
+                  ${!imageUrl ? '📰 Cervical Cancer News' : ''}
+                </div>
+                <div class="article-content">
+                  <span class="article-date">${publishedDate}</span>
+                  <h5>${article.title || 'Untitled'}</h5>
+                  <p>${article.description ? article.description.slice(0, 150) + '...' : 'Read more about this important topic.'}</p>
+                  <a href="${article.url || '#'}" target="_blank" rel="noopener" class="btn-outline-teal">Read more</a>
+                </div>
+              </div>
+            `;
+
+            grid.appendChild(col);
+          });
+
+          // Re-initialize AOS for new dynamic elements
+          AOS.refresh();
+        } else {
+          // No articles returned; show static fallback
+          showFallback();
+        }
+      } catch (error) {
+        console.error('Failed to load live news:', error);
+        showFallback();
+      }
+    }
+
+    function showFallback() {
+      document.getElementById('news-loading').style.display = 'none';
+      document.getElementById('news-grid').innerHTML = '';
+      document.getElementById('fallback-news').style.display = 'flex';
+    }
+
+    // Load when DOM is ready
+    document.addEventListener('DOMContentLoaded', loadLiveNews);
+  </script>
+</body>
+</html>

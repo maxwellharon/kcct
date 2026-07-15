@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+  <meta name="description" content="Partner with the Kenya Cervical Cancer Trust. Meet our founding patron Dr. Claudia Mason, Guardian Hospital Meru, and other partners driving cervical cancer elimination in Kenya." />
+  <meta name="keywords" content="partners, cervical cancer trust, Dr. Claudia Mason, Guardian Hospital Meru, sponsor, collaborate, Kenya" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Partners – Kenya Cervical Cancer Trust" />
+  <meta property="og:description" content="Our partners make our work possible. Learn how to collaborate with us to save women's lives." />
+  <meta property="og:image" content="images/og-image.jpg" />
+  <meta property="og:url" content="https://www.kenyacervicalcancertrust.org/partners.html" />
+
+  <title>Partners – Kenya Cervical Cancer Trust</title>
+  <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon" />
+
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+  <link rel="stylesheet" href="css/font-awesome.min.css" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --kc-purple: #62327c;
+      --kc-teal: #327b83;
+      --kc-light: #f9f5fc;
+      --kc-dark: #1a1a2e;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #fff;
+      color: #333;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+    .navbar {
+      background: rgba(255, 255, 255, 0.97);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      padding: 15px 0;
+      transition: all 0.3s;
+    }
+    .navbar-brand img {
+      height: 50px;
+    }
+    .nav-link {
+      color: var(--kc-dark) !important;
+      font-weight: 600;
+      margin: 0 10px;
+      transition: color 0.3s;
+      font-size: 0.95rem;
+    }
+    .nav-link:hover {
+      color: var(--kc-teal) !important;
+    }
+    .btn-donate {
+      background: var(--kc-purple);
+      color: #fff !important;
+      border-radius: 30px;
+      padding: 10px 25px;
+      font-weight: 700;
+      transition: background 0.3s;
+    }
+    .btn-donate:hover {
+      background: var(--kc-teal);
+    }
+
+    .page-header {
+      background: linear-gradient(135deg, rgba(98,50,124,0.85) 0%, rgba(50,123,131,0.8) 100%), url('images/program-linkages.jpg') center/cover no-repeat;
+      padding: 120px 0 70px;
+      color: #fff;
+      text-align: center;
+    }
+    .page-header h1 {
+      font-weight: 700;
+      font-size: 3rem;
+    }
+
+    section {
+      padding: 80px 0;
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+    .section-title h2 {
+      font-weight: 700;
+      font-size: 2.5rem;
+      color: var(--kc-dark);
+      position: relative;
+      display: inline-block;
+    }
+    .section-title h2:after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 4px;
+      background: var(--kc-teal);
+      margin: 15px auto 0;
+    }
+    .section-title p {
+      color: #666;
+      margin-top: 15px;
+      font-size: 1.1rem;
+    }
+
+    /* Partner logo card */
+    .partner-card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+      text-align: center;
+      transition: transform 0.3s ease;
+      height: 100%;
+      margin-bottom: 30px;
+      cursor: pointer;
+    }
+    .partner-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+    }
+    .partner-card img {
+      max-height: 100px;
+      max-width: 180px;
+      margin-bottom: 20px;
+    }
+    .partner-card h5 {
+      font-weight: 700;
+      color: var(--kc-purple);
+    }
+    .partner-card p {
+      color: #555;
+      font-size: 0.95rem;
+    }
+
+    /* Testimonial */
+    .testimonial-box {
+      background: var(--kc-light);
+      border-radius: 20px;
+      padding: 35px;
+      margin-bottom: 30px;
+      position: relative;
+    }
+    .testimonial-box p {
+      font-style: italic;
+    }
+    .testimonial-box .author {
+      font-weight: 700;
+      color: var(--kc-teal);
+      margin-top: 15px;
+    }
+
+    /* How to partner steps */
+    .step-number {
+      display: inline-block;
+      width: 50px;
+      height: 50px;
+      line-height: 50px;
+      background: var(--kc-purple);
+      color: #fff;
+      border-radius: 50%;
+      font-size: 1.5rem;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    /* Footer – consistent */
+    footer {
+      background: var(--kc-dark);
+      color: #ccc;
+      padding: 60px 0 20px;
+    }
+    footer h5 {
+      color: #fff;
+      font-weight: 700;
+      margin-bottom: 25px;
+    }
+    footer a {
+      color: #ccc;
+      text-decoration: none;
+    }
+    footer a:hover {
+      color: var(--kc-teal);
+    }
+    .footer-logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #fff;
+    }
+    .footer-links li {
+      list-style: none;
+      margin-bottom: 10px;
+    }
+    .social-icons a {
+      display: inline-block;
+      width: 40px;
+      height: 40px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 50%;
+      text-align: center;
+      line-height: 40px;
+      margin-right: 8px;
+      transition: background 0.3s;
+    }
+    .social-icons a:hover {
+      background: var(--kc-teal);
+    }
+
+    @media (max-width: 768px) {
+      .page-header h1 { font-size: 2.2rem; }
+    }
+    /* ── Hamburger Icon Color ── */
+.navbar-toggler {
+  border: 2px solid var(--kc-teal) !important;
+  padding: 8px 10px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+.navbar-toggler:hover {
+  background: var(--kc-light);
+}
+
+/* Custom hamburger icon lines */
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30' viewBox='0 0 30 30'%3e%3cpath stroke='%23327b83' stroke-linecap='round' stroke-miterlimit='10' stroke-width='3' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+/* ── Mobile Menu Dropdown Styling ── */
+@media (max-width: 991px) {
+  .navbar-collapse {
+    background: linear-gradient(135deg, rgba(98,50,124,0.97) 0%, rgba(50,123,131,0.95) 100%);
+    border-radius: 0 0 20px 20px;
+    padding: 20px;
+    margin-top: 10px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  }
+
+  /* White text for all nav links on mobile */
+  .navbar-collapse .nav-link {
+    color: #fff !important;
+    font-size: 1.05rem;
+    padding: 10px 15px !important;
+    border-radius: 10px;
+    transition: background 0.3s;
+  }
+  .navbar-collapse .nav-link:hover {
+    background: rgba(255,255,255,0.15);
+    color: #fff !important;
+  }
+
+  /* Dropdown toggles */
+  .navbar-collapse .dropdown-toggle {
+    color: #fff !important;
+  }
+
+  /* Dropdown menus on mobile */
+  .navbar-collapse .dropdown-menu {
+    background: rgba(255,255,255,0.1);
+    border: none;
+    border-radius: 10px;
+    padding: 8px 0;
+    margin-left: 10px;
+    backdrop-filter: blur(4px);
+  }
+  .navbar-collapse .dropdown-item {
+    color: #fff !important;
+    padding: 8px 20px;
+    font-weight: 500;
+  }
+  .navbar-collapse .dropdown-item:hover {
+    background: rgba(255,255,255,0.2);
+    color: #fff !important;
+  }
+
+  /* Donate button on mobile */
+  .navbar-nav .btn-donate {
+    background: #fff;
+    color: var(--kc-purple) !important;
+    margin-top: 10px;
+    text-align: center;
+    display: block;
+    font-weight: 700;
+  }
+  .navbar-nav .btn-donate:hover {
+    background: #f0e6f5;
+    color: var(--kc-purple) !important;
+  }
+
+  /* Active nav link */
+  .navbar-collapse .nav-link.active,
+  .navbar-collapse .nav-item.active .nav-link {
+    background: rgba(255,255,255,0.2);
+    font-weight: 700;
+  }
+}
+
+/* ── Desktop Dropdown Hover ── */
+@media (min-width: 992px) {
+  .dropdown-menu {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 10px 0;
+    margin-top: 10px;
+    background: #fff;
+  }
+  .dropdown-item {
+    padding: 8px 25px;
+    font-weight: 500;
+    transition: all 0.2s;
+  }
+  .dropdown-item:hover {
+    background: var(--kc-light);
+    color: var(--kc-purple);
+  }
+}
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/kcct-logo.png" alt="KCCT" style="height: 50px;">
+      </a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto align-items-center">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+  
+          <!-- About Us Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              About
+            </a>
+            <div class="dropdown-menu" aria-labelledby="aboutDropdown">
+              <a class="dropdown-item" href="about.html">About Us</a>
+              <a class="dropdown-item" href="about.html#reports">Annual Reports</a>
+              <a class="dropdown-item" href="about.html#financials">Audited Financials</a>
+              <a class="dropdown-item" href="about.html#governance">Governance</a>
+            </div>
+          </li>
+  
+          <!-- Our Work Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="workDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              Our Work
+            </a>
+            <div class="dropdown-menu" aria-labelledby="workDropdown">
+              <a class="dropdown-item" href="programs.html">All Programmes</a>
+              <a class="dropdown-item" href="impact.html">Impact & Stats</a>
+              <a class="dropdown-item" href="patient-advocacy.html">Patient Advocacy</a>
+            </div>
+          </li>
+  
+          <!-- Get Involved Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="involvedDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              Get Involved
+            </a>
+            <div class="dropdown-menu" aria-labelledby="involvedDropdown">
+              <a class="dropdown-item" href="donate.html">Donate</a>
+              <a class="dropdown-item" href="partners.html">Partners</a>
+              <a class="dropdown-item" href="contact.html#volunteer">Volunteer</a>
+            </div>
+          </li>
+  
+          <!-- Media Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="mediaDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              Media
+            </a>
+            <div class="dropdown-menu" aria-labelledby="mediaDropdown">
+              <a class="dropdown-item" href="news.html">News & Initiatives</a>
+              <a class="dropdown-item" href="medical-info.html">Medical Info</a>
+              <a class="dropdown-item" href="gallery.html">Gallery <span class="badge badge-pill ml-1" style="background:var(--kc-teal); font-size:0.65rem;">Soon</span></a>
+            </div>
+          </li>
+  
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+  
+          <li class="nav-item ml-2">
+            <a class="btn btn-donate" href="donate.html">Donate</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header" data-aos="fade-in">
+    <div class="container">
+      <h1>Our Partners</h1>
+      <p class="lead">We don’t work alone. Everything we achieve is made possible by the individuals, institutions, and communities who believe in a cervical cancer‑free Kenya.</p>
+    </div>
+  </div>
+
+  <!-- WHY PARTNERSHIPS MATTER -->
+  <section data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>Why Partnerships Matter</h2>
+      </div>
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-4">
+          <img src="images/program-linkages.jpg" alt="Handshake between partners" class="img-fluid rounded-3 shadow">
+        </div>
+        <div class="col-lg-6">
+          <p class="lead">Cervical cancer is a complex problem that no single organisation can solve alone. It requires health systems, community trust, financial resources, and political will – all brought together through strong partnerships.</p>
+          <p>At the Kenya Cervical Cancer Trust, we see our partners as co‑creators of impact. From the community health volunteer who walks for miles to bring a woman for screening, to the international foundation that funds a vaccine drive, every contribution matters.</p>
+          <p>Our partnership model is built on transparency, shared goals, and a commitment to putting women and girls first. We don’t just accept funds – we build lasting relationships that strengthen the entire healthcare ecosystem.</p>
+          <p><strong>When you partner with us, you become part of a movement that is saving lives, one screening at a time.</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CURRENT PARTNERS -->
+  <section style="background: #f9f5fc;" data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>Our Esteemed Partners</h2>
+        <p>Meet the organisations and individuals who walk this journey with us.</p>
+      </div>
+
+      <div class="row">
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+          <div class="partner-card">
+            <img src="images/Dr. Claudia Mason.avif" alt="Dr. Claudia Mason">
+            <h5>Dr. Claudia Mason</h5>
+            <p class="text-muted">Founding Patron & International Advisor</p>
+            <p>Dr. Mason not only founded the Trust but continues to provide strategic guidance and global networking. Her lifetime commitment ensures the founding vision never fades.</p>
+            <a href="about.html" class="btn btn-sm" style="background:var(--kc-teal); color:#fff;">Read her story</a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+          <div class="partner-card">
+            <img src="images/partner-guardian-hospital.jpeg" alt="Guardian Hospital Meru">
+            <h5>Guardian Hospital Meru</h5>
+            <p class="text-muted">Medical Partner</p>
+            <p>Guardian Hospital provides state-of-the-art treatment for women referred from our screening camps. Their team of gynaecologists and oncologists offers cryotherapy, LEEP, and surgical care at subsidised rates.</p>
+            <a href="https://www.guardianhospital.co.ke" target="_blank" class="btn btn-sm" style="background:var(--kc-teal); color:#fff;">Visit website</a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+          <div class="partner-card">
+            <img src="images/moh.png" alt="Ministry of Health Kenya">
+            <h5>Ministry of Health, Kenya</h5>
+            <p class="text-muted">Government Collaborator</p>
+            <p>We work hand‑in‑hand with the National Cancer Control Programme and county health departments to align our efforts with national guidelines and ensure sustainability.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="row mt-4">
+        <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="0">
+          <div class="partner-card">
+            <img src="images/gosk.png" alt="World Health Organization">
+            <h5>Gynaecologic Oncology Society of Kenya</h5>
+            <p>Technical support and global best practices for cervical cancer elimination.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+          <div class="partner-card">
+            <img src="images/brand.svg" alt="Rotary Club of Nairobi">
+            <h5>Dr Kalebi Labs</h5>
+            <p>Primary partner in lab tests</p>
+          </div>
+        </div>
+        <!-- <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+          <div class="partner-card">
+            <img src="images/partner-akdn.png" alt="Aga Khan Development Network">
+            <h5>Aga Khan Health Services</h5>
+            <p>Training nurses and providing quality assurance for our screening programmes.</p>
+          </div>
+        </div> -->
+        <!-- <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
+          <div class="partner-card">
+            <img src="images/partner-women4cancer.png" alt="Women4Cancer Early Detection">
+            <h5>Women4Cancer</h5>
+            <p>A grassroots CBO that mobilises women in remote villages for screening and health talks.</p>
+          </div>
+        </div> -->
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT PARTNERS SAY -->
+  <section data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>What Our Partners Say</h2>
+      </div>
+      <div class="row">
+        <div class="col-md-6">
+          <div class="testimonial-box" data-aos="fade-right">
+            <p>"Partnering with KCCT was one of the best decisions we've made. We have seen firsthand how a well‑managed trust can turn donations into real health outcomes. The transparency and dedication of the team are unmatched."</p>
+            <div class="author">– Dr. Peter M., Medical Director, Guardian Hospital Meru</div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="testimonial-box" data-aos="fade-left">
+            <p>"KCCT’s school‑based HPV vaccination programme is a model for the country. Working together, we have reached girls who would otherwise never have been protected. This is a partnership that truly saves lives."</p>
+            <div class="author">– County Director of Health, Kiambu</div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="testimonial-box" data-aos="fade-right">
+            <p>"I have supported many charities, but KCCT stands out because they treat me like a true partner, not just a donor. I get regular updates, see where my money goes, and know the women we are helping. That means everything."</p>
+            <div class="author">– Anonymous Major Donor</div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="testimonial-box" data-aos="fade-left">
+            <p>"As a corporate partner, we wanted a cause that aligned with our values. KCCT gave us that and more – employee engagement opportunities, visibility, and the satisfaction of making a tangible difference in women’s health."</p>
+            <div class="author">– HR Director, Safaricom Foundation (future partnership)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW TO BECOME A PARTNER -->
+  <section style="background: #eef7f8;" data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>Become a Partner</h2>
+        <p>There are many ways to collaborate, and we tailor each partnership to fit your goals and resources.</p>
+      </div>
+
+      <div class="row">
+        <div class="col-md-6 col-lg-4 mb-4" data-aos="flip-up">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body text-center">
+              <div class="step-number mb-3">1</div>
+              <h5>Corporate Sponsor</h5>
+              <p>Align your brand with a life‑saving cause. We offer naming opportunities for mobile clinics, vaccination drives, and annual reports. Employee giving and volunteering programmes available.</p>
+              <p class="small"><strong>Minimum commitment:</strong> KSh 500,000 per year</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 mb-4" data-aos="flip-up" data-aos-delay="100">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body text-center">
+              <div class="step-number mb-3">2</div>
+              <h5>Medical Partner</h5>
+              <p>If you run a hospital, clinic, or laboratory, you can provide discounted or free services for our patients. We handle the outreach; you deliver the care. This is a powerful way to give back while growing your referral network.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 mb-4" data-aos="flip-up" data-aos-delay="200">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body text-center">
+              <div class="step-number mb-3">3</div>
+              <h5>Research & Academic Partner</h5>
+              <p>Collaborate on operational research, publish joint papers, or host student attachments. Our data and field infrastructure can support your studies while you help us improve our programmes.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 mb-4" data-aos="flip-up" data-aos-delay="0">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body text-center">
+              <div class="step-number mb-3">4</div>
+              <h5>Community‑Based Organisation</h5>
+              <p>Are you already working with women in a specific region? Let’s team up. We provide training, screening supplies, and referral pathways; you bring the community trust and local mobilisation.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 mb-4" data-aos="flip-up" data-aos-delay="100">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body text-center">
+              <div class="step-number mb-3">5</div>
+              <h5>Government & Policy Partner</h5>
+              <p>We work with national and county governments to integrate cervical cancer services into public health systems. If you represent a government body, we can help you achieve your cervical cancer targets.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 mb-4" data-aos="flip-up" data-aos-delay="200">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body text-center">
+              <div class="step-number mb-3">6</div>
+              <h5>Individual Donor / Philanthropist</h5>
+              <p>You don’t need to be an institution to make a difference. Join our Mchanga campaign or set up a recurring donation. We’ll keep you updated on the exact impact of your gift.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNERSHIP BENEFITS -->
+  <section data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>What You Gain as a Partner</h2>
+      </div>
+      <div class="row">
+        <div class="col-md-4 text-center mb-4" data-aos="fade-up">
+          <i class="fa fa-eye fa-3x mb-3" style="color:var(--kc-teal);"></i>
+          <h5>Visibility & Recognition</h5>
+          <p>Your logo on our website, annual reports, social media, and at our events. We tell the world about your contribution.</p>
+        </div>
+        <div class="col-md-4 text-center mb-4" data-aos="fade-up" data-aos-delay="100">
+          <i class="fa fa-line-chart fa-3x mb-3" style="color:var(--kc-teal);"></i>
+          <h5>Measurable Impact</h5>
+          <p>We provide detailed quarterly reports showing exactly how your support translated into women screened, girls vaccinated, and lives saved.</p>
+        </div>
+        <div class="col-md-4 text-center mb-4" data-aos="fade-up" data-aos-delay="200">
+          <i class="fa fa-handshake-o fa-3x mb-3" style="color:var(--kc-teal);"></i>
+          <h5>Network & Collaboration</h5>
+          <p>Access to our network of health professionals, government contacts, and international organisations working on cervical cancer.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MCHANGA & DONOR WALL -->
+  <section style="background: #f9f5fc;" data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>Donate via Mchanga – Join Our Fundraising Community</h2>
+        <p>Our current public campaign is raising KSh 10 million to screen 50,000 more women. See how close we are – and add your name to the donor wall.</p>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8 text-center">
+          <div class="progress mx-auto mb-4" style="max-width:500px; height:45px;">
+            <div class="progress-bar" style="width:28%; background:var(--kc-teal); color:#fff; font-weight:700; font-size:1.1rem;">
+              KSh 2,800,000 raised
+            </div>
+          </div>
+          <p class="mb-4"><strong>340+ donors</strong> have already contributed. Will you be next?</p>
+          <a href="https://www.mchanga.africa/fundraiser/kcct" target="_blank" class="btn btn-lg" style="background:var(--kc-purple); color:#fff; border-radius:30px; font-weight:700;">Donate on Mchanga</a>
+        </div>
+      </div>
+
+      <div class="row mt-5">
+        <div class="col-md-6">
+          <h4 class="mb-4"><i class="fa fa-star mr-2" style="color:var(--kc-teal);"></i>Top Supporters</h4>
+          <div class="list-group">
+            <div class="list-group-item d-flex justify-content-between align-items-center">
+              Dr. Claudia Mason
+              <span class="badge" style="background:var(--kc-purple);">KSh 500,000</span>
+            </div>
+            <div class="list-group-item d-flex justify-content-between align-items-center">
+              Guardian Hospital Meru
+              <span class="badge" style="background:var(--kc-purple);">KSh 500,000</span>
+            </div>
+            <div class="list-group-item d-flex justify-content-between align-items-center">
+              Rotary Club of Nairobi
+              <span class="badge" style="background:var(--kc-purple);">KSh 250,000</span>
+            </div>
+            <div class="list-group-item d-flex justify-content-between align-items-center">
+              Anonymous Donor
+              <span class="badge" style="background:var(--kc-purple);">KSh 200,000</span>
+            </div>
+            <div class="list-group-item d-flex justify-content-between align-items-center">
+              Jane W. (individual donor)
+              <span class="badge" style="background:var(--kc-purple);">KSh 5,000</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <h4 class="mb-4"><i class="fa fa-users mr-2" style="color:var(--kc-teal);"></i>Become a Monthly Donor</h4>
+          <p>For as little as KSh 500 per month, you can ensure that a woman receives screening every single month. Recurring donations are the lifeblood of our sustainability.</p>
+          <p>Set up a standing order to:</p>
+          <p><strong>Account Name:</strong> Kenya Cervical Cancer Trust<br>
+          <strong>Bank:</strong> [Bank details will appear here once account opened]<br>
+          <strong>M‑Pesa Paybill:</strong> [Coming soon]</p>
+          <p>Or simply click the Mchanga button and select “Monthly”.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNERSHIP FAQs -->
+  <section data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>Frequently Asked Questions by Partners</h2>
+      </div>
+      <div class="row">
+        <div class="col-md-6 mb-4">
+          <h5>Is my donation tax‑deductible?</h5>
+          <p>We are a registered charitable trust. While we await formal PBO status, we provide official receipts for all donations, which may be eligible for tax relief under Kenyan law.</p>
+        </div>
+        <div class="col-md-6 mb-4">
+          <h5>Can I visit a project site?</h5>
+          <p>Absolutely. We encourage partners to see the work firsthand. We arrange field visits to screening camps and partner hospitals so you can witness the impact.</p>
+        </div>
+        <div class="col-md-6 mb-4">
+          <h5>How do you ensure funds are not misused?</h5>
+          <p>Our Trust Deed caps administrative expenses at 10%, all expenditures above KSh 10M require a special board resolution, and we are audited annually by an independent firm.</p>
+        </div>
+        <div class="col-md-6 mb-4">
+          <h5>Can my company run an employee volunteer programme?</h5>
+          <p>Yes, we have a structured corporate volunteering programme. Your staff can help at screening camps, health talks, or administrative tasks. It’s a fantastic team‑building experience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <section class="text-center" style="background: linear-gradient(135deg, var(--kc-teal), var(--kc-purple)); color:#fff;" data-aos="zoom-in">
+    <div class="container">
+      <h2>Let’s Start a Conversation</h2>
+      <p class="lead mb-4">Whether you represent a hospital, a corporation, a foundation, or you are an individual who wants to give back – we would love to hear from you.</p>
+      <a href="contact.html" class="btn btn-lg" style="background:#fff; color:var(--kc-purple); border-radius:30px; font-weight:700; margin-right:10px;">Contact Us</a>
+      <a href="mailto:partnerships@kenyacervicalcancertrust.org" class="btn btn-lg" style="background:transparent; border:2px solid #fff; color:#fff; border-radius:30px; font-weight:700;">Email Us Directly</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="index.html" class="footer-logo">KCCT</a>
+          <p class="mt-3">Kenya Cervical Cancer Trust is a charitable trust dedicated to eliminating cervical cancer in Kenya. Saving women’s lives, one screening at a time.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fa fa-facebook"></i></a>
+            <a href="#"><i class="fa fa-twitter"></i></a>
+            <a href="#"><i class="fa fa-linkedin"></i></a>
+            <a href="#"><i class="fa fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="col-md-2 mb-4">
+          <h5>Quick Links</h5>
+          <ul class="footer-links list-unstyled">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="programs.html">Our Work</a></li>
+            <li><a href="impact.html">Impact</a></li>
+            <li><a href="partners.html">Partners</a></li>
+            <li><a href="patient-advocacy.html">Patient Advocacy</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h5>Transparency</h5>
+          <ul class="footer-links list-unstyled">
+            <li><a href="about.html#reports">Annual Reports</a></li>
+            <li><a href="about.html#financials">Audited Financials</a></li>
+            <li><a href="about.html#governance">Governance</a></li>
+            <li><a href="about.html#strategy">Strategic Plan</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h5>Contact Us</h5>
+          <p><i class="fa fa-map-marker mr-2"></i>Merchant Square Riverside Drive, Block D 5th Floor<br>P.O Box 748-00517, Nairobi</p>
+          <p><i class="fa fa-envelope mr-2"></i>info@kenyacervicalcancertrust.org</p>
+          <p><i class="fa fa-phone mr-2"></i>+254 726 619 362</p>
+        </div>
+      </div>
+      <hr style="border-color: rgba(255,255,255,0.1);">
+      <div class="text-center">
+        <small>© 2026 Kenya Cervical Cancer Trust. All rights reserved. | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Use</a></small>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+  <script src="js/bootstrap.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 800, once: true });
+  </script>
+</body>
+</html>

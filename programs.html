@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+  <meta name="description" content="The Kenya Cervical Cancer Trust’s comprehensive programs: HPV vaccination, cervical screening, treatment, patient navigation, community education, research, and advocacy." />
+  <meta name="keywords" content="cervical cancer programs, HPV vaccination Kenya, screening camps, patient navigation, women's health, trust projects" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Our Work – Kenya Cervical Cancer Trust" />
+  <meta property="og:description" content="From prevention to policy, our programs cover the entire cervical cancer care continuum in Kenya." />
+  <meta property="og:image" content="images/og-image.jpg" />
+  <meta property="og:url" content="https://www.kenyacervicalcancertrust.org/programs.html" />
+
+  <title>Our Work – Kenya Cervical Cancer Trust</title>
+  <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon" />
+
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+  <link rel="stylesheet" href="css/font-awesome.min.css" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --kc-purple: #62327c;
+      --kc-teal: #327b83;
+      --kc-light: #f9f5fc;
+      --kc-dark: #1a1a2e;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #fff;
+      color: #333;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+    .navbar {
+      background: rgba(255, 255, 255, 0.97);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      padding: 15px 0;
+      transition: all 0.3s;
+    }
+    .navbar-brand img {
+      height: 50px;
+    }
+    .nav-link {
+      color: var(--kc-dark) !important;
+      font-weight: 600;
+      margin: 0 10px;
+      transition: color 0.3s;
+      font-size: 0.95rem;
+    }
+    .nav-link:hover {
+      color: var(--kc-teal) !important;
+    }
+    .btn-donate {
+      background: var(--kc-purple);
+      color: #fff !important;
+      border-radius: 30px;
+      padding: 10px 25px;
+      font-weight: 700;
+      transition: background 0.3s;
+    }
+    .btn-donate:hover {
+      background: var(--kc-teal);
+    }
+
+    .page-header {
+      background: linear-gradient(135deg, rgba(98,50,124,0.9) 0%, rgba(50,123,131,0.85) 100%), url('images/programs-header-bg.jpg') center/cover no-repeat;
+      padding: 120px 0 70px;
+      color: #fff;
+      text-align: center;
+    }
+    .page-header h1 {
+      font-weight: 700;
+      font-size: 3rem;
+    }
+
+    section {
+      padding: 80px 0;
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+    .section-title h2 {
+      font-weight: 700;
+      font-size: 2.5rem;
+      color: var(--kc-dark);
+      position: relative;
+      display: inline-block;
+    }
+    .section-title h2:after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 4px;
+      background: var(--kc-teal);
+      margin: 15px auto 0;
+    }
+    .section-title p {
+      color: #666;
+      margin-top: 15px;
+      font-size: 1.1rem;
+    }
+
+    /* Program card / detailed block */
+    .program-block {
+      background: #fff;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 35px rgba(0,0,0,0.06);
+      margin-bottom: 40px;
+      transition: transform 0.3s;
+    }
+    .program-block:hover {
+      transform: translateY(-5px);
+    }
+    .program-block .row {
+      align-items: center;
+    }
+    .program-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      min-height: 280px;
+    }
+    .program-content {
+      padding: 35px;
+    }
+    .program-content h3 {
+      font-weight: 700;
+      color: var(--kc-purple);
+      margin-bottom: 15px;
+    }
+    .program-content p {
+      color: #555;
+      line-height: 1.7;
+    }
+    .icon-circle {
+      display: inline-block;
+      width: 60px;
+      height: 60px;
+      line-height: 60px;
+      text-align: center;
+      border-radius: 50%;
+      background: var(--kc-light);
+      color: var(--kc-teal);
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+    }
+
+    .btn-outline-purple {
+      border: 2px solid var(--kc-purple);
+      color: var(--kc-purple);
+      border-radius: 30px;
+      padding: 10px 30px;
+      font-weight: 600;
+      transition: all 0.3s;
+      display: inline-block;
+    }
+    .btn-outline-purple:hover {
+      background: var(--kc-purple);
+      color: #fff;
+      text-decoration: none;
+    }
+
+    /* Footer – same as previous pages */
+    footer {
+      background: var(--kc-dark);
+      color: #ccc;
+      padding: 60px 0 20px;
+    }
+    footer h5 {
+      color: #fff;
+      font-weight: 700;
+      margin-bottom: 25px;
+    }
+    footer a {
+      color: #ccc;
+      text-decoration: none;
+    }
+    footer a:hover {
+      color: var(--kc-teal);
+    }
+    .footer-logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #fff;
+    }
+    .footer-links li {
+      list-style: none;
+      margin-bottom: 10px;
+    }
+    .social-icons a {
+      display: inline-block;
+      width: 40px;
+      height: 40px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 50%;
+      text-align: center;
+      line-height: 40px;
+      margin-right: 8px;
+      transition: background 0.3s;
+    }
+    .social-icons a:hover {
+      background: var(--kc-teal);
+    }
+
+    @media (max-width: 768px) {
+      .page-header h1 { font-size: 2.2rem; }
+      .program-content { padding: 25px; }
+    }
+    /* ── Hamburger Icon Color ── */
+.navbar-toggler {
+  border: 2px solid var(--kc-teal) !important;
+  padding: 8px 10px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+.navbar-toggler:hover {
+  background: var(--kc-light);
+}
+
+/* Custom hamburger icon lines */
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30' viewBox='0 0 30 30'%3e%3cpath stroke='%23327b83' stroke-linecap='round' stroke-miterlimit='10' stroke-width='3' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+/* ── Mobile Menu Dropdown Styling ── */
+@media (max-width: 991px) {
+  .navbar-collapse {
+    background: linear-gradient(135deg, rgba(98,50,124,0.97) 0%, rgba(50,123,131,0.95) 100%);
+    border-radius: 0 0 20px 20px;
+    padding: 20px;
+    margin-top: 10px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  }
+
+  /* White text for all nav links on mobile */
+  .navbar-collapse .nav-link {
+    color: #fff !important;
+    font-size: 1.05rem;
+    padding: 10px 15px !important;
+    border-radius: 10px;
+    transition: background 0.3s;
+  }
+  .navbar-collapse .nav-link:hover {
+    background: rgba(255,255,255,0.15);
+    color: #fff !important;
+  }
+
+  /* Dropdown toggles */
+  .navbar-collapse .dropdown-toggle {
+    color: #fff !important;
+  }
+
+  /* Dropdown menus on mobile */
+  .navbar-collapse .dropdown-menu {
+    background: rgba(255,255,255,0.1);
+    border: none;
+    border-radius: 10px;
+    padding: 8px 0;
+    margin-left: 10px;
+    backdrop-filter: blur(4px);
+  }
+  .navbar-collapse .dropdown-item {
+    color: #fff !important;
+    padding: 8px 20px;
+    font-weight: 500;
+  }
+  .navbar-collapse .dropdown-item:hover {
+    background: rgba(255,255,255,0.2);
+    color: #fff !important;
+  }
+
+  /* Donate button on mobile */
+  .navbar-nav .btn-donate {
+    background: #fff;
+    color: var(--kc-purple) !important;
+    margin-top: 10px;
+    text-align: center;
+    display: block;
+    font-weight: 700;
+  }
+  .navbar-nav .btn-donate:hover {
+    background: #f0e6f5;
+    color: var(--kc-purple) !important;
+  }
+
+  /* Active nav link */
+  .navbar-collapse .nav-link.active,
+  .navbar-collapse .nav-item.active .nav-link {
+    background: rgba(255,255,255,0.2);
+    font-weight: 700;
+  }
+}
+
+/* ── Desktop Dropdown Hover ── */
+@media (min-width: 992px) {
+  .dropdown-menu {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 10px 0;
+    margin-top: 10px;
+    background: #fff;
+  }
+  .dropdown-item {
+    padding: 8px 25px;
+    font-weight: 500;
+    transition: all 0.2s;
+  }
+  .dropdown-item:hover {
+    background: var(--kc-light);
+    color: var(--kc-purple);
+  }
+}
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/kcct-logo.png" alt="KCCT" style="height: 50px;">
+      </a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto align-items-center">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+  
+          <!-- About Us Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              About
+            </a>
+            <div class="dropdown-menu" aria-labelledby="aboutDropdown">
+              <a class="dropdown-item" href="about.html">About Us</a>
+              <a class="dropdown-item" href="about.html#reports">Annual Reports</a>
+              <a class="dropdown-item" href="about.html#financials">Audited Financials</a>
+              <a class="dropdown-item" href="about.html#governance">Governance</a>
+            </div>
+          </li>
+  
+          <!-- Our Work Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="workDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              Our Work
+            </a>
+            <div class="dropdown-menu" aria-labelledby="workDropdown">
+              <a class="dropdown-item" href="programs.html">All Programmes</a>
+              <a class="dropdown-item" href="impact.html">Impact & Stats</a>
+              <a class="dropdown-item" href="patient-advocacy.html">Patient Advocacy</a>
+            </div>
+          </li>
+  
+          <!-- Get Involved Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="involvedDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              Get Involved
+            </a>
+            <div class="dropdown-menu" aria-labelledby="involvedDropdown">
+              <a class="dropdown-item" href="donate.html">Donate</a>
+              <a class="dropdown-item" href="partners.html">Partners</a>
+              <a class="dropdown-item" href="contact.html#volunteer">Volunteer</a>
+            </div>
+          </li>
+  
+          <!-- Media Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="mediaDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              Media
+            </a>
+            <div class="dropdown-menu" aria-labelledby="mediaDropdown">
+              <a class="dropdown-item" href="news.html">News & Initiatives</a>
+              <a class="dropdown-item" href="medical-info.html">Medical Info</a>
+              <a class="dropdown-item" href="gallery.html">Gallery <span class="badge badge-pill ml-1" style="background:var(--kc-teal); font-size:0.65rem;">Soon</span></a>
+            </div>
+          </li>
+  
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+  
+          <li class="nav-item ml-2">
+            <a class="btn btn-donate" href="donate.html">Donate</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header" data-aos="fade-in">
+    <div class="container">
+      <h1>Our Work</h1>
+      <p class="lead">Every program we run is designed to save a life – from vaccination to survivorship, we leave no woman behind.</p>
+    </div>
+  </div>
+
+  <!-- INTRODUCTION -->
+  <section data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>What We Do</h2>
+        <p>The Kenya Cervical Cancer Trust works across the entire cervical cancer continuum. Our seventeen core objectives translate into tangible action on the ground.</p>
+      </div>
+      <div class="row">
+        <div class="col-md-4 text-center mb-4" data-aos="zoom-in">
+          <div class="icon-circle"><i class="fa fa-shield"></i></div>
+          <h5>Prevention</h5>
+          <p>HPV vaccination for girls, community education on risk factors, and breaking down cultural barriers.</p>
+        </div>
+        <div class="col-md-4 text-center mb-4" data-aos="zoom-in" data-aos-delay="100">
+          <div class="icon-circle"><i class="fa fa-search"></i></div>
+          <h5>Early Detection</h5>
+          <p>Affordable, accessible screening using VIA, HPV DNA testing, and mobile camps in remote areas.</p>
+        </div>
+        <div class="col-md-4 text-center mb-4" data-aos="zoom-in" data-aos-delay="200">
+          <div class="icon-circle"><i class="fa fa-heartbeat"></i></div>
+          <h5>Care & Treatment</h5>
+          <p>Timely treatment of precancerous lesions, navigation to cancer care, and financial assistance for vulnerable patients.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DETAILED PROGRAM BLOCKS -->
+  <section style="background: #f9f5fc;" data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>Our Programmes in Detail</h2>
+      </div>
+
+      <!-- HPV Vaccination -->
+      <div class="program-block" data-aos="fade-right">
+        <div class="row no-gutters">
+          <div class="col-lg-6">
+            <img src="images/program-vaccination.jpg" alt="HPV vaccination of a young girl" class="program-img">
+          </div>
+          <div class="col-lg-6">
+            <div class="program-content">
+              <h3>1. HPV Vaccination Uptake</h3>
+              <p>We work with the Ministry of Health, schools, and community health volunteers to ensure every eligible girl receives the two-dose HPV vaccine. Our teams conduct school-based campaigns, community outreaches, and health facility strengthening to increase coverage, especially in underserved counties.</p>
+              <p><strong>Target:</strong> 90% vaccination coverage among girls 9–14 years by 2030.</p>
+              <p><strong>Reach to date:</strong> 45,000+ girls vaccinated.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Screening -->
+      <div class="program-block" data-aos="fade-left">
+        <div class="row no-gutters flex-lg-row-reverse">
+          <div class="col-lg-6">
+            <img src="images/program-screening.png" alt="Cervical cancer screening using VIA" class="program-img">
+          </div>
+          <div class="col-lg-6">
+            <div class="program-content">
+              <h3>2. Accessible Screening Services</h3>
+              <p>We bring screening directly to women. Our mobile clinics set up in markets, churches, and health centres offer free or low-cost Visual Inspection with Acetic Acid (VIA) and HPV testing. We target women aged 30–49, linking any positive results to immediate cryotherapy or further investigation.</p>
+              <p><strong>Screening camps held:</strong> 200+ across 25 counties.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Timely Diagnosis & Treatment -->
+      <div class="program-block" data-aos="fade-right">
+        <div class="row no-gutters">
+          <div class="col-lg-6">
+            <img src="images/program-treatment.png" alt="Cryotherapy procedure" class="program-img">
+          </div>
+          <div class="col-lg-6">
+            <div class="program-content">
+              <h3>3. Timely Diagnosis and Treatment of Precancer</h3>
+              <p>For women who screen positive, we provide same-day treatment using cryotherapy or thermal ablation in our partner facilities. Where advanced care is needed, we facilitate referrals to county hospitals. Our patient navigators ensure no woman is lost to follow-up.</p>
+              <p><strong>Precancerous lesions treated:</strong> 8,000+</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Patient Navigation -->
+      <div class="program-block" data-aos="fade-left">
+        <div class="row no-gutters flex-lg-row-reverse">
+          <div class="col-lg-6">
+            <img src="images/program-navigation.png" alt="Patient navigator with a woman" class="program-img">
+          </div>
+          <div class="col-lg-6">
+            <div class="program-content">
+              <h3>4. Patient Navigation & Linkage to Care</h3>
+              <p>From the moment a woman receives an abnormal result, she is assigned a personal navigator. Navigators provide counselling, book appointments, arrange transport, and accompany her through treatment. This support continues through recovery and into survivorship.</p>
+              <p><strong>Active navigators:</strong> 35 trained community health workers and nurses.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Addressing Barriers -->
+      <div class="program-block" data-aos="fade-right">
+        <div class="row no-gutters">
+          <div class="col-lg-6">
+            <img src="images/program-barriers.jpg" alt="Community dialogue session" class="program-img">
+          </div>
+          <div class="col-lg-6">
+            <div class="program-content">
+              <h3>5. Breaking Social, Cultural, and Financial Barriers</h3>
+              <p>We conduct community dialogues with elders, religious leaders, and women’s groups to address myths and stigma around cervical cancer. Financial assistance covers transport, diagnostic tests, and temporary income support so that no woman has to choose between treatment and feeding her family.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Research & Data -->
+      <div class="program-block" data-aos="fade-left">
+        <div class="row no-gutters flex-lg-row-reverse">
+          <div class="col-lg-6">
+            <img src="images/program-research.jpg" alt="Data collection on a tablet" class="program-img">
+          </div>
+          <div class="col-lg-6">
+            <div class="program-content">
+              <h3>6. Research, Data Collection & Evidence Generation</h3>
+              <p>We support operational research to understand barriers, evaluate new screening technologies, and measure programme impact. Our data is published openly and used to inform national policy. We also maintain a real-time dashboard of screening and vaccination outcomes.</p>
+              <p><strong>Publications:</strong> 4 peer-reviewed papers in 2025–2026.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Healthcare Worker Training -->
+      <div class="program-block" data-aos="fade-right">
+        <div class="row no-gutters">
+          <div class="col-lg-6">
+            <img src="images/program-training.jpg" alt="Nurses training on cryotherapy" class="program-img">
+          </div>
+          <div class="col-lg-6">
+            <div class="program-content">
+              <h3>7. Training & Capacity Building</h3>
+              <p>We train nurses, clinical officers, and community health volunteers in cervical cancer screening, treatment of precancer, and patient counselling. Our curriculum is accredited by the Ministry of Health and uses a combination of classroom and hands-on mentorship.</p>
+              <p><strong>Health workers trained:</strong> 500+</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Awareness & Education -->
+      <div class="program-block" data-aos="fade-left">
+        <div class="row no-gutters flex-lg-row-reverse">
+          <div class="col-lg-6">
+            <img src="images/program-awareness.jpg" alt="Health education session" class="program-img">
+          </div>
+          <div class="col-lg-6">
+            <div class="program-content">
+              <h3>8. Public Awareness & Education Campaigns</h3>
+              <p>Using radio, social media, roadshows, and printed materials in local languages, we educate communities about cervical cancer prevention. Our campaigns debunk myths and encourage women to get screened.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Financial Assistance -->
+      <div class="program-block" data-aos="fade-right">
+        <div class="row no-gutters">
+          <div class="col-lg-6">
+            <img src="images/program-financial.jpg" alt="Woman receiving support" class="program-img">
+          </div>
+          <div class="col-lg-6">
+            <div class="program-content">
+              <h3>9. Financial Assistance for Vulnerable Patients</h3>
+              <p>We provide subsidies and direct cash transfers to women who cannot afford treatment, transport, or post-treatment care. Our social workers assess need and ensure assistance reaches those who need it most.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Economic Empowerment -->
+      <div class="program-block" data-aos="fade-left">
+        <div class="row no-gutters flex-lg-row-reverse">
+          <div class="col-lg-6">
+            <img src="images/program-empowerment.jpg" alt="Women in a support group" class="program-img">
+          </div>
+          <div class="col-lg-6">
+            <div class="program-content">
+              <h3>10. Socio-Economic Empowerment</h3>
+              <p>We partner with organisations that provide vocational training, micro-grants, and support groups for cervical cancer survivors. Financial independence is a critical part of long-term recovery and resilience.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Linkages & Partnerships -->
+      <div class="program-block" data-aos="fade-right">
+        <div class="row no-gutters">
+          <div class="col-lg-6">
+            <img src="images/program-linkages.jpg" alt="Meeting with partner organizations" class="program-img">
+          </div>
+          <div class="col-lg-6">
+            <div class="program-content">
+              <h3>11. National & International Linkages</h3>
+              <p>We foster collaboration with government agencies, global health organisations, and other public benefit organisations. This network amplifies our reach and enables us to share best practices.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Publications & Conferences -->
+      <div class="program-block" data-aos="fade-left">
+        <div class="row no-gutters flex-lg-row-reverse">
+          <div class="col-lg-6">
+            <img src="images/program-conference.jpg" alt="Conference presentation" class="program-img">
+          </div>
+          <div class="col-lg-6">
+            <div class="program-content">
+              <h3>12. Publications, Conferences & Knowledge Sharing</h3>
+              <p>We publish reports, peer-reviewed articles, and host annual stakeholder meetings. Our team presents at national and international conferences to share our model and learn from others.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- OTHER INITIATIVES SUMMARY -->
+  <section data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>Everything We Do</h2>
+        <p>The Trust Deed lists 17 objectives. Here’s how the remaining ones translate into action.</p>
+      </div>
+      <div class="row">
+        <div class="col-md-6 col-lg-4 mb-4" data-aos="flip-up">
+          <div class="info-box p-4" style="background:#fff; border-radius:15px; box-shadow:0 5px 20px rgba(0,0,0,0.05); height:100%;">
+            <i class="fa fa-bullhorn fa-2x mb-3" style="color:var(--kc-teal);"></i>
+            <h5>Advocacy & Policy Dialogue</h5>
+            <p>We engage policymakers to improve cervical cancer services, secure budget allocations, and integrate screening into primary healthcare.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 mb-4" data-aos="flip-up" data-aos-delay="50">
+          <div class="info-box p-4" style="background:#fff; border-radius:15px; box-shadow:0 5px 20px rgba(0,0,0,0.05); height:100%;">
+            <i class="fa fa-line-chart fa-2x mb-3" style="color:var(--kc-teal);"></i>
+            <h5>Evidence Generation & System Strengthening</h5>
+            <p>We contribute data to national cancer registries and help health facilities improve their screening workflows and supply chains.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 mb-4" data-aos="flip-up" data-aos-delay="100">
+          <div class="info-box p-4" style="background:#fff; border-radius:15px; box-shadow:0 5px 20px rgba(0,0,0,0.05); height:100%;">
+            <i class="fa fa-venus-double fa-2x mb-3" style="color:var(--kc-teal);"></i>
+            <h5>Economic & Social Empowerment of Women</h5>
+            <p>Beyond health, we support women's groups with skills training and microfinance linkages, recognising that poverty fuels cervical cancer deaths.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 mb-4" data-aos="flip-up" data-aos-delay="150">
+          <div class="info-box p-4" style="background:#fff; border-radius:15px; box-shadow:0 5px 20px rgba(0,0,0,0.05); height:100%;">
+            <i class="fa fa-book fa-2x mb-3" style="color:var(--kc-teal);"></i>
+            <h5>Publications & Resource Development</h5>
+            <p>We produce toolkits, training manuals, and IEC materials in Swahili and local languages for health workers and community use.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 mb-4" data-aos="flip-up" data-aos-delay="200">
+          <div class="info-box p-4" style="background:#fff; border-radius:15px; box-shadow:0 5px 20px rgba(0,0,0,0.05); height:100%;">
+            <i class="fa fa-handshake-o fa-2x mb-3" style="color:var(--kc-teal);"></i>
+            <h5>Conferences, Meetings & Exhibitions</h5>
+            <p>We host an annual symposium on cervical cancer elimination and participate in key global forums to share lessons learned.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 mb-4" data-aos="flip-up" data-aos-delay="250">
+          <div class="info-box p-4" style="background:#fff; border-radius:15px; box-shadow:0 5px 20px rgba(0,0,0,0.05); height:100%;">
+            <i class="fa fa-heart fa-2x mb-3" style="color:var(--kc-teal);"></i>
+            <h5>Patient Support & Navigation Services</h5>
+            <p>Our navigators walk with women from diagnosis through to discharge, providing holistic support that addresses mental, social, and financial needs.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <section style="background: #eef7f8;" data-aos="zoom-in">
+    <div class="container text-center">
+      <h2 style="font-weight:700;">Help Us Expand These Programmes</h2>
+      <p class="lead">Every donation funds a vaccine, a screening, a navigator. Together we can save thousands of women.</p>
+      <a href="donate.html" class="btn-donate btn-lg mr-2">Donate Now</a>
+      <a href="contact.html" class="btn-outline-purple">Partner With Us</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="index.html" class="footer-logo">KCCT</a>
+          <p class="mt-3">Kenya Cervical Cancer Trust is a charitable trust dedicated to eliminating cervical cancer in Kenya. Saving women’s lives, one screening at a time.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fa fa-facebook"></i></a>
+            <a href="#"><i class="fa fa-twitter"></i></a>
+            <a href="#"><i class="fa fa-linkedin"></i></a>
+            <a href="#"><i class="fa fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="col-md-2 mb-4">
+          <h5>Quick Links</h5>
+          <ul class="footer-links list-unstyled">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="programs.html">Our Work</a></li>
+            <li><a href="impact.html">Impact</a></li>
+            <li><a href="partners.html">Partners</a></li>
+            <li><a href="patient-advocacy.html">Patient Advocacy</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h5>Transparency</h5>
+          <ul class="footer-links list-unstyled">
+            <li><a href="about.html#reports">Annual Reports</a></li>
+            <li><a href="about.html#financials">Audited Financials</a></li>
+            <li><a href="about.html#governance">Governance</a></li>
+            <li><a href="about.html#strategy">Strategic Plan</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h5>Contact Us</h5>
+          <p><i class="fa fa-map-marker mr-2"></i>Merchant Square Riverside Drive, Block D 5th Floor<br>P.O Box 748-00517, Nairobi</p>
+          <p><i class="fa fa-envelope mr-2"></i>info@kenyacervicalcancertrust.org</p>
+          <p><i class="fa fa-phone mr-2"></i>+254 726 619 362</p>
+        </div>
+      </div>
+      <hr style="border-color: rgba(255,255,255,0.1);">
+      <div class="text-center">
+        <small>© 2026 Kenya Cervical Cancer Trust. All rights reserved. | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Use</a></small>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+  <script src="js/bootstrap.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 800, once: true });
+  </script>
+</body>
+</html>

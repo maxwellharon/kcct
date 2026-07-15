@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Explore the Kenya Cervical Cancer Trust's impact: live statistics, annual reports, success stories, and transparent financial allocation. We are saving women's lives." />
+  <meta name="keywords" content="impact, cervical cancer stats, Kenya, screening results, vaccination coverage, trust transparency, reports" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Our Impact – Kenya Cervical Cancer Trust" />
+  <meta property="og:description" content="See the numbers, stories, and transparency behind our mission to eliminate cervical cancer in Kenya." />
+  <meta property="og:image" content="images/og-image.jpg" />
+  <meta property="og:url" content="https://www.kenyacervicalcancertrust.org/impact.html" />
+
+  <title>Our Impact – Kenya Cervical Cancer Trust</title>
+  <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon" />
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="css/font-awesome.min.css" />
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --kc-purple: #62327c;
+      --kc-teal: #327b83;
+      --kc-light: #f9f5fc;
+      --kc-dark: #1a1a2e;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #fff;
+      color: #333;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+    .navbar {
+      background: rgba(255, 255, 255, 0.97);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      padding: 15px 0;
+      transition: all 0.3s;
+    }
+    .navbar-brand img {
+      height: 50px;
+    }
+    .nav-link {
+      color: var(--kc-dark) !important;
+      font-weight: 600;
+      margin: 0 10px;
+      transition: color 0.3s;
+      font-size: 0.95rem;
+    }
+    .nav-link:hover {
+      color: var(--kc-teal) !important;
+    }
+    .btn-donate {
+      background: var(--kc-purple);
+      color: #fff !important;
+      border-radius: 30px;
+      padding: 10px 25px;
+      font-weight: 700;
+      transition: background 0.3s;
+    }
+    .btn-donate:hover {
+      background: var(--kc-teal);
+    }
+
+    .page-header {
+      background: linear-gradient(135deg, rgba(98,50,124,0.85) 0%, rgba(50,123,131,0.8) 100%), url('images/impact-header-bg.jpg') center/cover no-repeat;
+      padding: 120px 0 70px;
+      color: #fff;
+      text-align: center;
+    }
+    .page-header h1 {
+      font-weight: 700;
+      font-size: 3rem;
+    }
+
+    section {
+      padding: 80px 0;
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+    .section-title h2 {
+      font-weight: 700;
+      font-size: 2.5rem;
+      color: var(--kc-dark);
+      position: relative;
+      display: inline-block;
+    }
+    .section-title h2:after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 4px;
+      background: var(--kc-teal);
+      margin: 15px auto 0;
+    }
+    .section-title p {
+      color: #666;
+      margin-top: 15px;
+      font-size: 1.1rem;
+    }
+
+    /* Stat card */
+    .stat-card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+      text-align: center;
+      margin-bottom: 30px;
+      transition: transform 0.3s;
+    }
+    .stat-card:hover {
+      transform: translateY(-5px);
+    }
+    .stat-number {
+      font-size: 3.5rem;
+      font-weight: 700;
+      color: var(--kc-purple);
+      line-height: 1.2;
+    }
+    .stat-label {
+      font-weight: 600;
+      color: #555;
+      margin-top: 10px;
+    }
+
+    /* Program impact box */
+    .impact-block {
+      background: var(--kc-light);
+      border-radius: 20px;
+      padding: 40px;
+      margin-bottom: 40px;
+    }
+    .impact-block h4 {
+      color: var(--kc-purple);
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+    .progress {
+      height: 25px;
+      border-radius: 15px;
+      background: #e0e0e0;
+      margin: 15px 0;
+    }
+    .progress-bar {
+      background: var(--kc-teal);
+      font-weight: 600;
+      border-radius: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+    }
+
+    /* Map placeholder */
+    .map-placeholder {
+      background: #ddd;
+      height: 400px;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #777;
+      font-size: 1.5rem;
+    }
+
+    .quote-box {
+      background: #fff;
+      border-left: 6px solid var(--kc-purple);
+      padding: 30px;
+      margin: 30px 0;
+      border-radius: 0 15px 15px 0;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+      font-style: italic;
+      font-size: 1.1rem;
+    }
+    .quote-author {
+      font-weight: 700;
+      color: var(--kc-teal);
+      margin-top: 15px;
+      font-style: normal;
+    }
+
+    /* Responsive images */
+    .impact-img {
+      width: 100%;
+      border-radius: 15px;
+      margin-bottom: 20px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    /* Footer – same as always */
+    footer {
+      background: var(--kc-dark);
+      color: #ccc;
+      padding: 60px 0 20px;
+    }
+    footer h5 {
+      color: #fff;
+      font-weight: 700;
+      margin-bottom: 25px;
+    }
+    footer a {
+      color: #ccc;
+      text-decoration: none;
+    }
+    footer a:hover {
+      color: var(--kc-teal);
+    }
+    .footer-logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #fff;
+    }
+    .footer-links li {
+      list-style: none;
+      margin-bottom: 10px;
+    }
+    .social-icons a {
+      display: inline-block;
+      width: 40px;
+      height: 40px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 50%;
+      text-align: center;
+      line-height: 40px;
+      margin-right: 8px;
+      transition: background 0.3s;
+    }
+    .social-icons a:hover {
+      background: var(--kc-teal);
+    }
+
+    @media (max-width: 768px) {
+      .page-header h1 { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="images/kcct-logo.png" alt="KCCT" style="height: 50px;">
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ml-auto align-items-center">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+
+        <!-- About Us Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            About
+          </a>
+          <div class="dropdown-menu" aria-labelledby="aboutDropdown">
+            <a class="dropdown-item" href="about.html">About Us</a>
+            <a class="dropdown-item" href="about.html#reports">Annual Reports</a>
+            <a class="dropdown-item" href="about.html#financials">Audited Financials</a>
+            <a class="dropdown-item" href="about.html#governance">Governance</a>
+          </div>
+        </li>
+
+        <!-- Our Work Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="workDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            Our Work
+          </a>
+          <div class="dropdown-menu" aria-labelledby="workDropdown">
+            <a class="dropdown-item" href="programs.html">All Programmes</a>
+            <a class="dropdown-item" href="impact.html">Impact & Stats</a>
+            <a class="dropdown-item" href="patient-advocacy.html">Patient Advocacy</a>
+          </div>
+        </li>
+
+        <!-- Get Involved Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="involvedDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            Get Involved
+          </a>
+          <div class="dropdown-menu" aria-labelledby="involvedDropdown">
+            <a class="dropdown-item" href="donate.html">Donate</a>
+            <a class="dropdown-item" href="partners.html">Partners</a>
+            <a class="dropdown-item" href="contact.html#volunteer">Volunteer</a>
+          </div>
+        </li>
+
+        <!-- Media Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="mediaDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+            Media
+          </a>
+          <div class="dropdown-menu" aria-labelledby="mediaDropdown">
+            <a class="dropdown-item" href="news.html">News & Initiatives</a>
+            <a class="dropdown-item" href="medical-info.html">Medical Info</a>
+            <a class="dropdown-item" href="gallery.html">Gallery <span class="badge badge-pill ml-1" style="background:var(--kc-teal); font-size:0.65rem;">Soon</span></a>
+          </div>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+
+        <li class="nav-item ml-2">
+          <a class="btn btn-donate" href="donate.html">Donate</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header" data-aos="fade-in">
+    <div class="container">
+      <h1>Our Impact</h1>
+      <p class="lead">Real numbers, real stories, real change – see how your support is transforming women’s health in Kenya.</p>
+    </div>
+  </div>
+
+  <!-- LIVE IMPACT DASHBOARD -->
+  <section data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>Live Impact Dashboard</h2>
+        <p>These numbers are updated quarterly and reflect our cumulative achievements since inception.</p>
+      </div>
+      <div class="row">
+        <div class="col-md-3 col-6">
+          <div class="stat-card" data-aos="zoom-in">
+            <div class="stat-number"><span class="counter" data-target="120000">0</span>+</div>
+            <div class="stat-label">Women Screened</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="stat-card" data-aos="zoom-in" data-aos-delay="100">
+            <div class="stat-number"><span class="counter" data-target="45000">0</span>+</div>
+            <div class="stat-label">Girls Vaccinated</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="stat-card" data-aos="zoom-in" data-aos-delay="200">
+            <div class="stat-number"><span class="counter" data-target="8000">0</span>+</div>
+            <div class="stat-label">Precancers Treated</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="stat-card" data-aos="zoom-in" data-aos-delay="300">
+            <div class="stat-number"><span class="counter" data-target="500">0</span>+</div>
+            <div class="stat-label">Health Workers Trained</div>
+          </div>
+        </div>
+      </div>
+      <div class="row mt-4">
+        <div class="col-md-4">
+          <div class="stat-card" data-aos="zoom-in" data-aos-delay="0">
+            <div class="stat-number"><span class="counter" data-target="25">0</span></div>
+            <div class="stat-label">Counties Reached</div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="stat-card" data-aos="zoom-in" data-aos-delay="100">
+            <div class="stat-number"><span class="counter" data-target="200">0</span>+</div>
+            <div class="stat-label">Mobile Screening Camps</div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="stat-card" data-aos="zoom-in" data-aos-delay="200">
+            <div class="stat-number"><span class="counter" data-target="350">0</span>+</div>
+            <div class="stat-label">Community Dialogues</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMME‑SPECIFIC IMPACT -->
+  <section style="background: #f9f5fc;" data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>How Each Programme Performs</h2>
+      </div>
+
+      <div class="impact-block" data-aos="fade-right">
+        <h4><i class="fa fa-medkit mr-2"></i>HPV Vaccination</h4>
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <p>We collaborate with the Ministry of Health to deliver the HPV vaccine in schools and outreach sites. Since our launch, we have directly supported the vaccination of <strong>45,000 girls</strong> aged 9–14 years in 15 counties.</p>
+            <div class="progress">
+              <div class="progress-bar" style="width: 45%;">45% of target (100,000)</div>
+            </div>
+            <small>Goal: 100,000 girls by 2028</small>
+          </div>
+          <div class="col-lg-6">
+            <img src="images/impact-vaccination.jpg" alt="Vaccination drive" class="impact-img mt-3 mt-lg-0">
+          </div>
+        </div>
+      </div>
+
+      <div class="impact-block" data-aos="fade-left">
+        <h4><i class="fa fa-stethoscope mr-2"></i>Cervical Cancer Screening</h4>
+        <div class="row align-items-center">
+          <div class="col-lg-6 order-lg-2">
+            <p>Through mobile camps and fixed sites, we have screened <strong>over 120,000 women</strong> using VIA and HPV testing. Of those, about 8% tested positive for precancerous lesions and were immediately linked to treatment.</p>
+            <div class="progress">
+              <div class="progress-bar" style="width: 24%;">24% of annual target (500,000)</div>
+            </div>
+            <small>Annual target: 500,000 screenings</small>
+          </div>
+          <div class="col-lg-6 order-lg-1">
+            <img src="images/impact-screening.jpeg" alt="Screening camp" class="impact-img mt-3 mt-lg-0">
+          </div>
+        </div>
+      </div>
+
+      <div class="impact-block" data-aos="fade-right">
+        <h4><i class="fa fa-hospital-o mr-2"></i>Treatment & Navigation</h4>
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <p>We have treated <strong>8,000 precancerous lesions</strong> using cryotherapy or LEEP, and referred over 1,200 women for advanced cancer care. Our 35 patient navigators ensured a <strong>92% treatment completion rate</strong> – far above the national average.</p>
+            <div class="progress">
+              <div class="progress-bar" style="width: 80%;">92% treatment completion</div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <img src="images/impact-treatment.png" alt="Treatment procedure" class="impact-img mt-3 mt-lg-0">
+          </div>
+        </div>
+      </div>
+
+      <div class="impact-block" data-aos="fade-left">
+        <h4><i class="fa fa-users mr-2"></i>Community Education & Empowerment</h4>
+        <p>We have held over <strong>350 community dialogues</strong>, reaching an estimated 180,000 people with accurate information on cervical cancer prevention. Our radio and social media campaigns have an estimated reach of <strong>2 million listeners</strong>.</p>
+        <p>Additionally, 1,200 women have benefited from our economic empowerment partnerships, receiving vocational training or micro-grants.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GEOGRAPHIC REACH MAP (placeholder) -->
+  <section data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>Where We Work</h2>
+        <p>Our programmes currently operate in 25 of Kenya’s 47 counties, with plans to expand to all regions by 2030.</p>
+      </div>
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="map-placeholder">
+            <span>Map showing county-level screening coverage<br>(Replace with interactive map)</span>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <h4>Top Performing Counties</h4>
+          <ul class="list-unstyled mt-4">
+            <li class="mb-3"><strong>Kiambu</strong> – 32,000 screenings</li>
+            <li class="mb-3"><strong>Meru</strong> – 18,500 screenings + vaccination hub</li>
+            <li class="mb-3"><strong>Nairobi</strong> – 15,000 screenings, urban navigation pilot</li>
+            <li class="mb-3"><strong>Kisumu</strong> – 12,400 screenings</li>
+            <li class="mb-3"><strong>Kakamega</strong> – 9,800 screenings</li>
+          </ul>
+          <p class="mt-3"><strong>New counties added in 2026:</strong> Baringo, Taita Taveta, Lamu.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANNUAL REPORTS & FINANCIAL TRANSPARENCY -->
+  <section style="background: #eef7f8;" data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>Transparency & Reports</h2>
+        <p>We publish all our financial and programmatic reports openly.</p>
+      </div>
+      <div class="row">
+        <div class="col-md-3 col-6 mb-4" data-aos="flip-left">
+          <div class="stat-card">
+            <i class="fa fa-file-pdf-o fa-3x mb-3" style="color:var(--kc-purple);"></i>
+            <h5>Annual Report 2025</h5>
+            <a href="documents/annual-report-2025.pdf" class="btn btn-sm btn-outline" style="border-color:var(--kc-teal); color:var(--kc-teal);">Download</a>
+          </div>
+        </div>
+        <div class="col-md-3 col-6 mb-4" data-aos="flip-left" data-aos-delay="100">
+          <div class="stat-card">
+            <i class="fa fa-bar-chart fa-3x mb-3" style="color:var(--kc-purple);"></i>
+            <h5>Audited Accounts 2025</h5>
+            <a href="documents/audited-accounts-2025.pdf" class="btn btn-sm btn-outline" style="border-color:var(--kc-teal); color:var(--kc-teal);">Download</a>
+          </div>
+        </div>
+        <div class="col-md-3 col-6 mb-4" data-aos="flip-left" data-aos-delay="200">
+          <div class="stat-card">
+            <i class="fa fa-map fa-3x mb-3" style="color:var(--kc-purple);"></i>
+            <h5>Strategic Plan 2025–2030</h5>
+            <a href="documents/strategic-plan-2025-2030.pdf" class="btn btn-sm btn-outline" style="border-color:var(--kc-teal); color:var(--kc-teal);">Download</a>
+          </div>
+        </div>
+        <div class="col-md-3 col-6 mb-4" data-aos="flip-left" data-aos-delay="300">
+          <div class="stat-card">
+            <i class="fa fa-pie-chart fa-3x mb-3" style="color:var(--kc-purple);"></i>
+            <h5>Quarterly Dashboard</h5>
+            <a href="documents/q2-2026-dashboard.pdf" class="btn btn-sm btn-outline" style="border-color:var(--kc-teal); color:var(--kc-teal);">Download</a>
+          </div>
+        </div>
+      </div>
+      <p class="text-center mt-3">All reports are independently audited by <strong>XYZ Audit Firm</strong> (appointed by special resolution of the Board).</p>
+    </div>
+  </section>
+
+  <!-- SUCCESS STORIES & TESTIMONIALS -->
+  <section data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>Lives Changed</h2>
+      </div>
+      <div class="row">
+        <div class="col-md-6 mb-4" data-aos="fade-right">
+          <div class="quote-box">
+            <p>"I had bleeding for months and thought it was normal. A friend brought me to a KCCT screening camp. They found a precancer and treated me the same day. I am now healthy and back to farming. Thank you for saving my life."</p>
+            <div class="quote-author">– Jane M., 42, Kiambu</div>
+          </div>
+        </div>
+        <div class="col-md-6 mb-4" data-aos="fade-left">
+          <div class="quote-box">
+            <p>"When I was diagnosed, I felt hopeless. But my navigator, Susan, called me every week, helped me get to the hospital, and even spoke to my employer. She never gave up on me. Today, I am cancer-free and I volunteer to help other women."</p>
+            <div class="quote-author">– Mary A., 38, Kisumu</div>
+          </div>
+        </div>
+        <div class="col-md-6 mb-4" data-aos="fade-right">
+          <div class="quote-box">
+            <p>"We took our daughter for the HPV vaccine after a school talk. Now we know she is protected. Every parent should do this."</p>
+            <div class="quote-author">– Grace N., mother, Meru</div>
+          </div>
+        </div>
+        <div class="col-md-6 mb-4" data-aos="fade-left">
+          <div class="quote-box">
+            <p>"As a nurse, the training I received from KCCT gave me the skills to screen women confidently. Now I train others in my county."</p>
+            <div class="quote-author">– Nurse Peninah, Kakamega</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MCHANGA CAMPAIGN PROGRESS -->
+  <section style="background: linear-gradient(135deg, var(--kc-teal), var(--kc-purple)); color:#fff;" data-aos="fade-up">
+    <div class="container text-center">
+      <h2>Donate via Mchanga – See Your Impact Grow</h2>
+      <p class="lead mb-4">Our current Mchanga campaign is raising funds to screen 50,000 more women in underserved counties.</p>
+      <div class="progress mx-auto" style="max-width:600px; height:40px;">
+        <div class="progress-bar" style="width:28%; background:#fff; color:var(--kc-dark); font-weight:700;">
+          KSh 2,800,000 / KSh 10,000,000
+        </div>
+      </div>
+      <p class="mt-3">340+ donors have contributed so far. <strong>Will you join them?</strong></p>
+      <a href="https://www.mchanga.africa/fundraiser/kcct" target="_blank" class="btn btn-lg" style="background:#fff; color:var(--kc-purple); border-radius:30px; font-weight:700; margin-top:20px;">Donate on Mchanga</a>
+      <div class="row mt-5 text-left">
+        <div class="col-md-4">
+          <h5>Recent Donors</h5>
+          <ul class="list-unstyled">
+            <li>Anonymous – KSh 50,000</li>
+            <li>Dr. Claudia Mason – KSh 200,000</li>
+            <li>Guardian Hospital Meru – KSh 500,000</li>
+            <li>Jane W. – KSh 1,000</li>
+            <li>Rotary Club Nairobi – KSh 100,000</li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5>How Your Donation Helps</h5>
+          <ul>
+            <li>KSh 500 – screens one woman</li>
+            <li>KSh 2,000 – treats a precancerous lesion</li>
+            <li>KSh 10,000 – trains a community health worker</li>
+            <li>KSh 50,000 – runs a mobile screening camp for 100 women</li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5>Donor Wall</h5>
+          <p>We honour every contribution. Major donors receive recognition (with permission) in our annual report and on our partner wall.</p>
+          <a href="partners.html" class="text-white"><u>See our partners</u></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEDIA & PUBLICATIONS -->
+  <section data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>In the Media</h2>
+      </div>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card border-0 shadow-sm">
+            <img src="images/media-article1.jpeg" class="card-img-top" alt="Article screenshot">
+            <div class="card-body">
+              <h6>Daily Nation, June 2026</h6>
+              <p>"Trust Takes Cervical Screening to Remote Villages in Meru"</p>
+              <a href="#" class="text-purple">Read article →</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card border-0 shadow-sm">
+            <img src="images/media-article2.jpg" class="card-img-top" alt="Article screenshot">
+            <div class="card-body">
+              <h6>Citizen TV, May 2026</h6>
+              <p>"HPV Vaccination Drive Reaches 10,000 Girls in a Week"</p>
+              <a href="#" class="text-purple">Watch clip →</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card border-0 shadow-sm">
+            <img src="images/media-article3.png" class="card-img-top" alt="Article screenshot">
+            <div class="card-body">
+              <h6>The Lancet Global Health, April 2026</h6>
+              <p>"Community‑Based Cervical Screening in Kenya: A Model for Africa"</p>
+              <a href="#" class="text-purple">Read paper →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE OF IMPACT -->
+  <section style="background: #f9f5fc;" data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>Key Milestones</h2>
+      </div>
+      <div class="timeline" style="position:relative; padding-left:40px;">
+        <div class="timeline-item mb-4" style="position:relative;">
+          <div style="position:absolute; left:-20px; top:0; width:16px; height:16px; background:var(--kc-purple); border-radius:50%; border:3px solid #fff; box-shadow:0 0 0 4px var(--kc-purple);"></div>
+          <strong>January 2026</strong> – Trust registered; office opens in Nairobi.
+        </div>
+        <div class="timeline-item mb-4" style="position:relative;">
+          <div style="position:absolute; left:-20px; top:0; width:16px; height:16px; background:var(--kc-purple); border-radius:50%; border:3px solid #fff; box-shadow:0 0 0 4px var(--kc-purple);"></div>
+          <strong>March 2026</strong> – First screening camp in Kiambu screens 2,000 women.
+        </div>
+        <div class="timeline-item mb-4" style="position:relative;">
+          <div style="position:absolute; left:-20px; top:0; width:16px; height:16px; background:var(--kc-purple); border-radius:50%; border:3px solid #fff; box-shadow:0 0 0 4px var(--kc-purple);"></div>
+          <strong>June 2026</strong> – Partnership with Guardian Hospital Meru for treatment referrals.
+        </div>
+        <div class="timeline-item mb-4" style="position:relative;">
+          <div style="position:absolute; left:-20px; top:0; width:16px; height:16px; background:var(--kc-purple); border-radius:50%; border:3px solid #fff; box-shadow:0 0 0 4px var(--kc-purple);"></div>
+          <strong>September 2026</strong> – Reached 100,000 screenings milestone.
+        </div>
+        <div class="timeline-item mb-4" style="position:relative;">
+          <div style="position:absolute; left:-20px; top:0; width:16px; height:16px; background:var(--kc-purple); border-radius:50%; border:3px solid #fff; box-shadow:0 0 0 4px var(--kc-purple);"></div>
+          <strong>December 2026 (projected)</strong> – Expand to 30 counties; train 1,000 health workers.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <section data-aos="zoom-in" class="text-center">
+    <div class="container">
+      <h2 style="font-weight:700;">Be Part of This Impact</h2>
+      <p class="lead">Every life saved starts with a donation, a partnership, or a conversation. Help us reach the next milestone.</p>
+      <a href="donate.html" class="btn-donate btn-lg mr-2">Donate</a>
+      <a href="contact.html" class="btn btn-outline" style="border:2px solid var(--kc-purple); color:var(--kc-purple); border-radius:30px; padding:10px 30px; font-weight:600;">Work With Us</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="index.html" class="footer-logo">KCCT</a>
+          <p class="mt-3">Kenya Cervical Cancer Trust is a charitable trust dedicated to eliminating cervical cancer in Kenya. Saving women’s lives, one screening at a time.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fa fa-facebook"></i></a>
+            <a href="#"><i class="fa fa-twitter"></i></a>
+            <a href="#"><i class="fa fa-linkedin"></i></a>
+            <a href="#"><i class="fa fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="col-md-2 mb-4">
+          <h5>Quick Links</h5>
+          <ul class="footer-links list-unstyled">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="programs.html">Our Work</a></li>
+            <li><a href="impact.html">Impact</a></li>
+            <li><a href="partners.html">Partners</a></li>
+            <li><a href="patient-advocacy.html">Patient Advocacy</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h5>Transparency</h5>
+          <ul class="footer-links list-unstyled">
+            <li><a href="about.html#reports">Annual Reports</a></li>
+            <li><a href="about.html#financials">Audited Financials</a></li>
+            <li><a href="about.html#governance">Governance</a></li>
+            <li><a href="about.html#strategy">Strategic Plan</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h5>Contact Us</h5>
+          <p><i class="fa fa-map-marker mr-2"></i>Merchant Square Riverside Drive, Block D 5th Floor<br>P.O Box 748-00517, Nairobi</p>
+          <p><i class="fa fa-envelope mr-2"></i>info@kenyacervicalcancertrust.org</p>
+          <p><i class="fa fa-phone mr-2"></i>+254 726 619 362</p>
+        </div>
+      </div>
+      <hr style="border-color: rgba(255,255,255,0.1);">
+      <div class="text-center">
+        <small>© 2026 Kenya Cervical Cancer Trust. All rights reserved. | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Use</a></small>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+  <script src="js/bootstrap.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 800, once: true });
+
+    // Counter animation
+    const counters = document.querySelectorAll('.counter');
+    const speed = 200;
+
+    function animateCounters() {
+      counters.forEach(counter => {
+        const target = +counter.getAttribute('data-target');
+        const count = +counter.innerText;
+        const increment = target / speed;
+        if (count < target) {
+          counter.innerText = Math.ceil(count + increment);
+          setTimeout(animateCounters, 1);
+        } else {
+          counter.innerText = target.toLocaleString();
+        }
+      });
+    }
+
+    const statsSection = document.querySelector('.stat-card');
+    if (statsSection) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            animateCounters();
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.5 });
+      observer.observe(statsSection);
+    }
+  </script>
+</body>
+</html>

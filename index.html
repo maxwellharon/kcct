@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Kenya Cervical Cancer Trust - Saving women's lives through HPV vaccination, screening, treatment and patient support in Kenya. A registered irrevocable charitable trust." />
+  <meta name="keywords" content="cervical cancer, Kenya, HPV vaccine, screening, women's health, trust, charity, Nairobi" />
+  <meta name="author" content="Kenya Cervical Cancer Trust" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Kenya Cervical Cancer Trust – Saving Women's Lives" />
+  <meta property="og:description" content="We are a charitable trust dedicated to eliminating cervical cancer in Kenya through prevention, screening, and care." />
+  <meta property="og:image" content="images/og-image.jpg" />
+  <meta property="og:url" content="https://www.kenyacervicalcancertrust.org" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <title>Kenya Cervical Cancer Trust – Saving Women's Lives</title>
+  <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon" />
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="css/font-awesome.min.css" />
+  <!-- Owl Carousel -->
+  <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+  <!-- Nice Select -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/css/nice-select.min.css" integrity="sha512-CruCP+TD3yXzlvvijET8wV5WxxEh5H8P4cmz0RFbKK6FlZ2sYl3AEsKlLPHbniXKSrDdFewhbmBK5skbdsASbQ==" crossorigin="anonymous" />
+  <!-- AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ── Responsive Logo ── */
+.logo-img {
+  height: 70px;
+  max-height: 70px;
+  width: auto;
+  transition: height 0.3s ease;
+}
+
+/* Slightly smaller on tablets */
+@media (max-width: 991px) {
+  .logo-img {
+    height: 55px;
+    max-height: 55px;
+  }
+}
+
+/* Even smaller on phones */
+@media (max-width: 576px) {
+  .logo-img {
+    height: 45px;
+    max-height: 45px;
+  }
+}
+
+/* ── Navbar General Improvements ── */
+.navbar {
+  background: rgba(255, 255, 255, 0.98);
+  box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+  padding: 10px 0;
+  transition: all 0.3s ease;
+}
+
+/* Navbar shrink on scroll (optional – add this class with JS) */
+.navbar.shrink {
+  padding: 5px 0;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+}
+.navbar.shrink .logo-img {
+  height: 50px;
+  max-height: 50px;
+}
+
+/* Better mobile menu spacing */
+@media (max-width: 991px) {
+  .navbar-nav {
+    padding-top: 15px;
+  }
+  .nav-item {
+    margin: 3px 0;
+  }
+  .navbar-nav .btn-donate {
+    display: inline-block;
+    margin-top: 10px;
+  }
+}
+
+/* Improve dropdown on mobile */
+@media (max-width: 991px) {
+  .dropdown-menu {
+    border: none;
+    background: #f9f5fc;
+    border-radius: 10px;
+    padding: 10px 0;
+  }
+  .dropdown-item {
+    padding: 8px 20px;
+  }
+}
+    :root {
+      --kc-purple: #62327c;
+      --kc-teal: #327b83;
+      --kc-light: #f9f5fc;
+      --kc-dark: #1a1a2e;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #fff;
+      color: #333;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: rgba(255, 255, 255, 0.97);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      padding: 15px 0;
+      transition: all 0.3s;
+    }
+    .navbar-brand img {
+      height: 50px;
+    }
+    .nav-link {
+      color: var(--kc-dark) !important;
+      font-weight: 600;
+      margin: 0 10px;
+      transition: color 0.3s;
+      font-size: 0.95rem;
+    }
+    .nav-link:hover {
+      color: var(--kc-teal) !important;
+    }
+    .btn-donate {
+      background: var(--kc-purple);
+      color: #fff !important;
+      border-radius: 30px;
+      padding: 10px 25px;
+      font-weight: 700;
+      transition: background 0.3s;
+    }
+    .btn-donate:hover {
+      background: var(--kc-teal);
+    }
+
+    /* Hero */
+    .hero_area {
+      position: relative;
+      min-height: 100vh;
+      background: linear-gradient(135deg, rgba(98,50,124,0.85) 0%, rgba(50,123,131,0.8) 100%), url('images/hero-women-kenya.jpg') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      color: #fff;
+    }
+    .hero_content {
+      padding: 100px 0 50px;
+    }
+    .hero_content h1 {
+      font-size: 3.5rem;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 25px;
+    }
+    .hero_content p {
+      font-size: 1.25rem;
+      margin-bottom: 35px;
+      opacity: 0.9;
+    }
+    .btn-hero {
+      background: #fff;
+      color: var(--kc-purple);
+      border: none;
+      border-radius: 30px;
+      padding: 12px 35px;
+      font-weight: 700;
+      font-size: 1rem;
+      margin-right: 15px;
+      transition: all 0.3s;
+    }
+    .btn-hero:hover {
+      background: var(--kc-teal);
+      color: #fff;
+    }
+    .btn-hero-outline {
+      background: transparent;
+      border: 2px solid #fff;
+      color: #fff;
+      border-radius: 30px;
+      padding: 12px 35px;
+      font-weight: 700;
+      transition: all 0.3s;
+    }
+    .btn-hero-outline:hover {
+      background: #fff;
+      color: var(--kc-purple);
+    }
+
+    /* Section common */
+    section {
+      padding: 80px 0;
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+    .section-title h2 {
+      font-weight: 700;
+      font-size: 2.5rem;
+      color: var(--kc-dark);
+      position: relative;
+      display: inline-block;
+    }
+    .section-title h2:after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 4px;
+      background: var(--kc-teal);
+      margin: 15px auto 0;
+    }
+    .section-title p {
+      color: #666;
+      margin-top: 15px;
+      font-size: 1.1rem;
+    }
+
+    /* About snippet */
+    .about_snippet .img-box img {
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      max-width: 100%;
+    }
+    .about_snippet .detail-box p {
+      font-size: 1.05rem;
+      line-height: 1.8;
+    }
+    .btn-read-more {
+      background: var(--kc-purple);
+      color: #fff;
+      border-radius: 30px;
+      padding: 12px 30px;
+      font-weight: 600;
+      transition: 0.3s;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .btn-read-more:hover {
+      background: var(--kc-teal);
+      color: #fff;
+    }
+
+    /* Impact Stats */
+    .stats-row {
+      background: var(--kc-light);
+      border-radius: 20px;
+      padding: 40px 20px;
+    }
+    .stat-item {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+    .stat-number {
+      font-size: 3rem;
+      font-weight: 700;
+      color: var(--kc-purple);
+      line-height: 1.2;
+    }
+    .stat-label {
+      font-weight: 500;
+      color: #555;
+    }
+
+    /* Programs cards */
+    .program-card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+      height: 100%;
+    }
+    .program-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+    }
+    .program-card i {
+      font-size: 3rem;
+      color: var(--kc-teal);
+      margin-bottom: 20px;
+    }
+    .program-card h5 {
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+    .program-card p {
+      color: #555;
+      font-size: 0.95rem;
+    }
+
+    /* Partners */
+    .partner-logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 15px;
+      background: #fff;
+      padding: 15px;
+      border-radius: 15px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+    .partner-logo:hover {
+      transform: scale(1.1);
+    }
+    .partner-logo img {
+      max-height: 80px;
+      max-width: 160px;
+    }
+
+    /* Donation progress */
+    .donation-box {
+      background: linear-gradient(135deg, var(--kc-teal), var(--kc-purple));
+      color: #fff;
+      padding: 50px;
+      border-radius: 20px;
+      text-align: center;
+    }
+    .donation-box h2 {
+      font-weight: 700;
+    }
+    .progress {
+      height: 35px;
+      border-radius: 20px;
+      background: rgba(255,255,255,0.2);
+      margin: 30px 0;
+    }
+    .progress-bar {
+      background: #fff;
+      color: var(--kc-dark);
+      font-weight: 700;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Testimonials */
+    .testimonial-item {
+      background: #fff;
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+      text-align: center;
+    }
+    .testimonial-item p {
+      font-style: italic;
+      color: #555;
+    }
+    .testimonial-item h6 {
+      font-weight: 700;
+      margin-top: 20px;
+      color: var(--kc-purple);
+    }
+
+    /* News cards */
+    .news-card {
+      background: #fff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+      margin-bottom: 30px;
+    }
+    .news-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .news-card .news-content {
+      padding: 20px;
+    }
+
+    /* FAQ Accordion */
+    .accordion-button {
+      background: #fff;
+      font-weight: 600;
+      color: var(--kc-dark);
+    }
+    .accordion-button:not(.collapsed) {
+      color: var(--kc-purple);
+      background: #f9f5fc;
+    }
+    .accordion-button:focus {
+      box-shadow: none;
+      border-color: var(--kc-teal);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--kc-dark);
+      color: #ccc;
+      padding: 60px 0 20px;
+    }
+    footer h5 {
+      color: #fff;
+      font-weight: 700;
+      margin-bottom: 25px;
+    }
+    footer a {
+      color: #ccc;
+      text-decoration: none;
+    }
+    footer a:hover {
+      color: var(--kc-teal);
+    }
+    .footer-logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #fff;
+    }
+    .footer-links li {
+      list-style: none;
+      margin-bottom: 10px;
+    }
+    .social-icons a {
+      display: inline-block;
+      width: 40px;
+      height: 40px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 50%;
+      text-align: center;
+      line-height: 40px;
+      margin-right: 8px;
+      transition: background 0.3s;
+    }
+    .social-icons a:hover {
+      background: var(--kc-teal);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero_content h1 {
+        font-size: 2.5rem;
+      }
+    }
+    /* ── Hamburger Icon Color ── */
+.navbar-toggler {
+  border: 2px solid var(--kc-teal) !important;
+  padding: 8px 10px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+.navbar-toggler:hover {
+  background: var(--kc-light);
+}
+
+/* Custom hamburger icon lines */
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30' viewBox='0 0 30 30'%3e%3cpath stroke='%23327b83' stroke-linecap='round' stroke-miterlimit='10' stroke-width='3' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+/* ── Mobile Menu Dropdown Styling ── */
+@media (max-width: 991px) {
+  .navbar-collapse {
+    background: linear-gradient(135deg, rgba(98,50,124,0.97) 0%, rgba(50,123,131,0.95) 100%);
+    border-radius: 0 0 20px 20px;
+    padding: 20px;
+    margin-top: 10px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  }
+
+  /* White text for all nav links on mobile */
+  .navbar-collapse .nav-link {
+    color: #fff !important;
+    font-size: 1.05rem;
+    padding: 10px 15px !important;
+    border-radius: 10px;
+    transition: background 0.3s;
+  }
+  .navbar-collapse .nav-link:hover {
+    background: rgba(255,255,255,0.15);
+    color: #fff !important;
+  }
+
+  /* Dropdown toggles */
+  .navbar-collapse .dropdown-toggle {
+    color: #fff !important;
+  }
+
+  /* Dropdown menus on mobile */
+  .navbar-collapse .dropdown-menu {
+    background: rgba(255,255,255,0.1);
+    border: none;
+    border-radius: 10px;
+    padding: 8px 0;
+    margin-left: 10px;
+    backdrop-filter: blur(4px);
+  }
+  .navbar-collapse .dropdown-item {
+    color: #fff !important;
+    padding: 8px 20px;
+    font-weight: 500;
+  }
+  .navbar-collapse .dropdown-item:hover {
+    background: rgba(255,255,255,0.2);
+    color: #fff !important;
+  }
+
+  /* Donate button on mobile */
+  .navbar-nav .btn-donate {
+    background: #fff;
+    color: var(--kc-purple) !important;
+    margin-top: 10px;
+    text-align: center;
+    display: block;
+    font-weight: 700;
+  }
+  .navbar-nav .btn-donate:hover {
+    background: #f0e6f5;
+    color: var(--kc-purple) !important;
+  }
+
+  /* Active nav link */
+  .navbar-collapse .nav-link.active,
+  .navbar-collapse .nav-item.active .nav-link {
+    background: rgba(255,255,255,0.2);
+    font-weight: 700;
+  }
+}
+
+/* ── Desktop Dropdown Hover ── */
+@media (min-width: 992px) {
+  .dropdown-menu {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 10px 0;
+    margin-top: 10px;
+    background: #fff;
+  }
+  .dropdown-item {
+    padding: 8px 25px;
+    font-weight: 500;
+    transition: all 0.2s;
+  }
+  .dropdown-item:hover {
+    background: var(--kc-light);
+    color: var(--kc-purple);
+  }
+}
+  </style>
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar navbar-expand-lg fixed-top py-2">
+    <div class="container">
+      <!-- Larger, responsive logo -->
+      <a class="navbar-brand mr-3" href="index.html">
+        <img 
+          src="images/logo.png" 
+          alt="Kenya Cervical Cancer Trust" 
+          class="logo-img"
+          style="height: 70px; max-height: 70px; width: auto;"
+        >
+      </a>
+      
+      <button 
+        class="navbar-toggler" 
+        type="button" 
+        data-toggle="collapse" 
+        data-target="#navbarNav" 
+        aria-controls="navbarNav" 
+        aria-expanded="false" 
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto align-items-center">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          
+          <!-- About Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              About
+            </a>
+            <div class="dropdown-menu" aria-labelledby="aboutDropdown">
+              <a class="dropdown-item" href="about.html">About Us</a>
+              <a class="dropdown-item" href="about.html#reports">Annual Reports</a>
+              <a class="dropdown-item" href="about.html#financials">Audited Financials</a>
+              <a class="dropdown-item" href="about.html#governance">Governance</a>
+            </div>
+          </li>
+          
+          <!-- Our Work Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="workDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              Our Work
+            </a>
+            <div class="dropdown-menu" aria-labelledby="workDropdown">
+              <a class="dropdown-item" href="programs.html">All Programmes</a>
+              <a class="dropdown-item" href="impact.html">Impact & Stats</a>
+              <a class="dropdown-item" href="patient-advocacy.html">Patient Advocacy</a>
+            </div>
+          </li>
+          
+          <!-- Get Involved Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="involvedDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              Get Involved
+            </a>
+            <div class="dropdown-menu" aria-labelledby="involvedDropdown">
+              <a class="dropdown-item" href="donate.html">Donate</a>
+              <a class="dropdown-item" href="partners.html">Partners</a>
+              <a class="dropdown-item" href="contact.html#volunteer">Volunteer</a>
+            </div>
+          </li>
+          
+          <!-- Media Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="mediaDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              Media
+            </a>
+            <div class="dropdown-menu" aria-labelledby="mediaDropdown">
+              <a class="dropdown-item" href="news.html">News & Initiatives</a>
+              <a class="dropdown-item" href="medical-info.html">Medical Info</a>
+              <a class="dropdown-item" href="gallery.html">Gallery</a>
+            </div>
+          </li>
+          
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+          
+          <li class="nav-item ml-lg-2 mt-2 mt-lg-0">
+            <a class="btn btn-donate" href="donate.html">Donate</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- ===== HERO ===== -->
+  <div class="hero_area" data-aos="fade-in">
+    <div class="container hero_content">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <h1 data-aos="fade-right" data-aos-delay="200">Saving Women's Lives from Cervical Cancer</h1>
+          <p data-aos="fade-right" data-aos-delay="400">Every day, 9 Kenyan women die from a preventable disease. We are changing that through vaccination, screening, and care.</p>
+          <div data-aos="fade-up" data-aos-delay="600">
+            <a href="donate.html" class="btn-hero">Donate Now</a>
+            <a href="about.html" class="btn-hero-outline">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== ABOUT SNIPPET ===== -->
+  <section class="about_snippet" data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>Who We Are</h2>
+        <p>An irrevocable charitable trust registered under the Trustees (Perpetual Succession) Act, Kenya.</p>
+      </div>
+      <div class="row align-items-center">
+        <div class="col-md-6 mb-4" data-aos="zoom-in">
+          <div class="img-box">
+            <img src="images/about-trust.jpg" alt="Kenyan women at a cervical cancer screening camp">
+          </div>
+        </div>
+        <div class="col-md-6" data-aos="fade-left">
+          <div class="detail-box">
+            <p>The Kenya Cervical Cancer Trust was founded by Dr. Claudia Mason, a passionate advocate for women’s health. Our mission is straightforward: eliminate cervical cancer as a public health threat in Kenya. We work with communities, government, and healthcare providers to increase HPV vaccination, screen women in remote areas, and ensure no woman dies because she couldn’t access care.</p>
+            <p>We are built on transparency. 90% of every shilling goes directly to programs benefiting girls and women. Our books are audited annually, and our strategies are publicly available.</p>
+            <a href="about.html" class="btn-read-more">Read Our Story</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== IMPACT STATS ===== -->
+  <section style="background: #f9f5fc;" data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>Our Impact So Far</h2>
+        <p>Numbers that reflect real lives changed across Kenya.</p>
+      </div>
+      <div class="stats-row">
+        <div class="row">
+          <div class="col-md-3 col-6">
+            <div class="stat-item" data-aos="flip-left">
+              <div class="stat-number"><span class="counter" data-target="120000">0</span>+</div>
+              <div class="stat-label">Women Screened</div>
+            </div>
+          </div>
+          <div class="col-md-3 col-6">
+            <div class="stat-item" data-aos="flip-left" data-aos-delay="100">
+              <div class="stat-number"><span class="counter" data-target="45000">0</span>+</div>
+              <div class="stat-label">Girls Vaccinated</div>
+            </div>
+          </div>
+          <div class="col-md-3 col-6">
+            <div class="stat-item" data-aos="flip-left" data-aos-delay="200">
+              <div class="stat-number"><span class="counter" data-target="8000">0</span>+</div>
+              <div class="stat-label">Patients Treated</div>
+            </div>
+          </div>
+          <div class="col-md-3 col-6">
+            <div class="stat-item" data-aos="flip-left" data-aos-delay="300">
+              <div class="stat-number"><span class="counter" data-target="25">0</span></div>
+              <div class="stat-label">Counties Reached</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROGRAMS OVERVIEW ===== -->
+  <section class="programs_section" data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>What We Do</h2>
+        <p>From prevention to survivorship, our programs cover the full spectrum of cervical cancer care.</p>
+      </div>
+      <div class="row">
+        <div class="col-md-4 col-sm-6 mb-4" data-aos="zoom-in" data-aos-delay="0">
+          <div class="program-card">
+            <i class="fa fa-medkit"></i>
+            <h5>HPV Vaccination</h5>
+            <p>We partner with schools and health facilities to reach every girl with the life-saving HPV vaccine.</p>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6 mb-4" data-aos="zoom-in" data-aos-delay="100">
+          <div class="program-card">
+            <i class="fa fa-stethoscope"></i>
+            <h5>Screening & Early Detection</h5>
+            <p>Mobile camps bring VIA and HPV testing to underserved communities, catching precancer early.</p>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6 mb-4" data-aos="zoom-in" data-aos-delay="200">
+          <div class="program-card">
+            <i class="fa fa-hospital-o"></i>
+            <h5>Treatment & Navigation</h5>
+            <p>We link every woman with an abnormal result to treatment and support her through the journey.</p>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6 mb-4" data-aos="zoom-in" data-aos-delay="0">
+          <div class="program-card">
+            <i class="fa fa-users"></i>
+            <h5>Community Education</h5>
+            <p>We break myths and stigma through door-to-door campaigns, radio shows, and community dialogues.</p>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6 mb-4" data-aos="zoom-in" data-aos-delay="100">
+          <div class="program-card">
+            <i class="fa fa-line-chart"></i>
+            <h5>Research & Data</h5>
+            <p>We conduct operational research to improve cervical cancer prevention and publish findings openly.</p>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6 mb-4" data-aos="zoom-in" data-aos-delay="200">
+          <div class="program-card">
+            <i class="fa fa-bullhorn"></i>
+            <h5>Advocacy & Policy</h5>
+            <p>We push for better national guidelines and increased funding for women’s cancer services.</p>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4">
+        <a href="programs.html" class="btn-read-more">View All Programs</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PARTNERS ===== -->
+  <section style="background: #eef7f8;" data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>Trusted Partners</h2>
+        <p>We collaborate with individuals and institutions committed to women’s health.</p>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-md-4 col-6" data-aos="zoom-in">
+          <div class="partner-logo">
+            <img src="images/Dr. Claudia Mason.avif" alt="Dr. Claudia Mason">
+            <span class="ml-3"><strong>Dr. Claudia Mason</strong><br>Founding Patron</span>
+          </div>
+        </div>
+        <div class="col-md-4 col-6" data-aos="zoom-in" data-aos-delay="100">
+          <div class="partner-logo">
+            <img src="images/partner-guardian-hospital.jpeg" alt="Guardian Hospital Meru">
+            <span class="ml-3"><strong>Guardian Hospital Meru</strong><br>Medical Partner</span>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-5">
+        <a href="partners.html" class="btn-read-more">Become a Partner</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DONATE & MCHANGA ===== -->
+  <section data-aos="fade-up">
+    <div class="container">
+      <div class="donation-box">
+        <h2>Support Our Work</h2>
+        <p class="lead">90% of your donation goes directly to cervical cancer prevention and treatment in Kenya.</p>
+        <div class="progress">
+          <div class="progress-bar" role="progressbar" style="width: 25%;" aria-valuenow="2500000" aria-valuemin="0" aria-valuemax="10000000">
+            KSh 2,500,000 raised of KSh 10,000,000
+          </div>
+        </div>
+        <p>Join 340+ donors already supporting our Mchanga campaign.</p>
+        <a href="https://www.mchanga.africa/fundraiser/kcct" target="_blank" class="btn-hero" style="background:#fff; color:var(--kc-purple); margin-top:20px;">Donate via Mchanga</a>
+        <a href="donate.html" class="btn-hero-outline ml-2">Other Ways to Give</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PATIENT TESTIMONIALS ===== -->
+  <section data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>Voices of Hope</h2>
+        <p>Real stories from women whose lives were transformed.</p>
+      </div>
+      <div class="owl-carousel owl-theme testimonial-carousel">
+        <div class="item">
+          <div class="testimonial-item">
+            <p>"I never knew a simple test could save my life. The trust found me in my village and walked with me until I was treated. Today I am cancer-free."</p>
+            <h6>– Mary W., Kiambu</h6>
+          </div>
+        </div>
+        <div class="item">
+          <div class="testimonial-item">
+            <p>"After my diagnosis, I lost hope. But the patient navigator called me every week, helped with transport, and held my hand. They gave me back my future."</p>
+            <h6>– Jane A., Kisumu</h6>
+          </div>
+        </div>
+        <div class="item">
+          <div class="testimonial-item">
+            <p>"My daughter got the HPV vaccine through the school program. I’m so grateful she is protected. Every parent should know about this."</p>
+            <h6>– Mercy N., Meru</h6>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4">
+        <a href="patient-advocacy.html" class="btn-read-more">More Stories</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEWS & INITIATIVES ===== -->
+  <section style="background: #f9f5fc;" data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>Latest News & Initiatives</h2>
+      </div>
+      <div class="row">
+        <div class="col-md-4">
+          <div class="news-card">
+            <img src="images/news-vaccination-drive.jpeg" alt="HPV vaccination drive">
+            <div class="news-content">
+              <h6>July 5, 2026</h6>
+              <h5>20,000 Girls Vaccinated in Meru County Drive</h5>
+              <a href="news.html">Read more →</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="news-card">
+            <img src="images/news-screening-camp.jpg" alt="Screening camp">
+            <div class="news-content">
+              <h6>June 18, 2026</h6>
+              <h5>Free Cervical Screening Camp Reaches Remote Villages</h5>
+              <a href="news.html">Read more →</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="news-card">
+            <img src="images/news-training-nurses.jpeg" alt="Training healthcare workers">
+            <div class="news-content">
+              <h6>May 30, 2026</h6>
+              <h5>We Trained 150 Nurses on Cryotherapy Procedures</h5>
+              <a href="news.html">Read more →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ACCORDION ===== -->
+  <section data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="accordion" id="faqAccordion">
+        <div class="card mb-3 border-0">
+          <div class="card-header bg-white" id="headingOne">
+            <h5 class="mb-0">
+              <button class="btn btn-link accordion-button w-100 text-left collapsed" type="button" data-toggle="collapse" data-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                Is the Kenya Cervical Cancer Trust a registered charity?
+              </button>
+            </h5>
+          </div>
+          <div id="collapseOne" class="collapse" aria-labelledby="headingOne" data-parent="#faqAccordion">
+            <div class="card-body">
+              Yes. We are registered as an irrevocable charitable trust under the Trustees (Perpetual Succession) Act, Chapter 164 of the Laws of Kenya. Our registration number and documents are available on the About Us page.
+            </div>
+          </div>
+        </div>
+        <div class="card mb-3 border-0">
+          <div class="card-header bg-white" id="headingTwo">
+            <h5 class="mb-0">
+              <button class="btn btn-link accordion-button w-100 text-left collapsed" type="button" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                How much of my donation goes directly to programs?
+              </button>
+            </h5>
+          </div>
+          <div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#faqAccordion">
+            <div class="card-body">
+              We strictly ensure that at least 90% of all funds are used for direct program activities (vaccination, screening, patient support). No more than 10% is spent on administrative and operating expenses, as stipulated in our Trust Deed.
+            </div>
+          </div>
+        </div>
+        <div class="card mb-3 border-0">
+          <div class="card-header bg-white" id="headingThree">
+            <h5 class="mb-0">
+              <button class="btn btn-link accordion-button w-100 text-left collapsed" type="button" data-toggle="collapse" data-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                Can I volunteer or partner with you?
+              </button>
+            </h5>
+          </div>
+          <div id="collapseThree" class="collapse" aria-labelledby="headingThree" data-parent="#faqAccordion">
+            <div class="card-body">
+              Absolutely. We welcome skilled volunteers, health professionals, and corporate partners. Visit our Contact page or Partners page to express your interest.
+            </div>
+          </div>
+        </div>
+        <div class="card mb-3 border-0">
+          <div class="card-header bg-white" id="headingFour">
+            <h5 class="mb-0">
+              <button class="btn btn-link accordion-button w-100 text-left collapsed" type="button" data-toggle="collapse" data-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                Where can I access your financial reports?
+              </button>
+            </h5>
+          </div>
+          <div id="collapseFour" class="collapse" aria-labelledby="headingFour" data-parent="#faqAccordion">
+            <div class="card-body">
+              Our audited financial statements, annual reports, and strategic plan are publicly available on our Transparency page (About Us section). We believe in full accountability.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="index.html" class="footer-logo">KCCT</a>
+          <p class="mt-3">Kenya Cervical Cancer Trust is a charitable trust dedicated to eliminating cervical cancer in Kenya. Saving women’s lives, one screening at a time.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fa fa-facebook"></i></a>
+            <a href="#"><i class="fa fa-twitter"></i></a>
+            <a href="#"><i class="fa fa-linkedin"></i></a>
+            <a href="#"><i class="fa fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="col-md-2 mb-4">
+          <h5>Quick Links</h5>
+          <ul class="footer-links list-unstyled">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="programs.html">Our Work</a></li>
+            <li><a href="impact.html">Impact</a></li>
+            <li><a href="partners.html">Partners</a></li>
+            <li><a href="patient-advocacy.html">Patient Advocacy</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h5>Transparency</h5>
+          <ul class="footer-links list-unstyled">
+            <li><a href="about.html#reports">Annual Reports</a></li>
+            <li><a href="about.html#financials">Audited Financials</a></li>
+            <li><a href="about.html#governance">Governance</a></li>
+            <li><a href="about.html#strategy">Strategic Plan</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h5>Contact Us</h5>
+          <p><i class="fa fa-map-marker mr-2"></i>Merchant Square Riverside Drive, Block D 5th Floor<br>P.O Box 748-00517, Nairobi</p>
+          <p><i class="fa fa-envelope mr-2"></i>info@kenyacervicalcancertrust.org</p>
+          <p><i class="fa fa-phone mr-2"></i>+254 726 619 362</p>
+        </div>
+      </div>
+      <hr style="border-color: rgba(255,255,255,0.1);">
+      <div class="text-center">
+        <small>© 2026 Kenya Cervical Cancer Trust. All rights reserved. | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Use</a></small>
+      </div>
+    </div>
+  </footer>
+
+  <!-- jQuery, Popper, Bootstrap -->
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+  <script src="js/bootstrap.js"></script>
+  <!-- Owl Carousel -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+  <!-- Nice Select -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js"></script>
+  <!-- AOS Animation -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 800,
+      once: true
+    });
+
+    // Counter animation
+    const counters = document.querySelectorAll('.counter');
+    const speed = 200;
+
+    const animateCounters = () => {
+      counters.forEach(counter => {
+        const target = +counter.getAttribute('data-target');
+        const count = +counter.innerText;
+        const increment = target / speed;
+        if (count < target) {
+          counter.innerText = Math.ceil(count + increment);
+          setTimeout(animateCounters, 1);
+        } else {
+          counter.innerText = target.toLocaleString();
+        }
+      });
+    };
+
+    // Start counter animation when the stats section is in view
+    const statsSection = document.querySelector('.stats-row');
+    if (statsSection) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            animateCounters();
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.5 });
+      observer.observe(statsSection);
+    }
+
+    // Testimonial carousel
+    $(document).ready(function(){
+      $('.testimonial-carousel').owlCarousel({
+        loop: true,
+        margin: 30,
+        nav: false,
+        dots: true,
+        autoplay: true,
+        autoplayTimeout: 5000,
+        responsive: {
+          0: { items: 1 },
+          768: { items: 2 }
+        }
+      });
+    });
+  </script>
+</body>
+</html>

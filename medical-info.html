@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+  <meta name="description" content="Learn about cervical cancer, HPV, vaccination, screening methods, and prevention. Trusted medical information from the Kenya Cervical Cancer Trust." />
+  <meta name="keywords" content="cervical cancer information, HPV, vaccination, screening, VIA, Pap smear, Kenya, women's health" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Cervical Cancer Medical Information – Kenya Cervical Cancer Trust" />
+  <meta property="og:description" content="Everything you need to know about cervical cancer, from prevention to treatment, in clear language." />
+  <meta property="og:image" content="images/og-image.jpg" />
+  <meta property="og:url" content="https://www.kenyacervicalcancertrust.org/medical-info.html" />
+
+  <title>Medical Information – Kenya Cervical Cancer Trust</title>
+  <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon" />
+
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+  <link rel="stylesheet" href="css/font-awesome.min.css" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --kc-purple: #62327c;
+      --kc-teal: #327b83;
+      --kc-light: #f9f5fc;
+      --kc-dark: #1a1a2e;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #fff;
+      color: #333;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+    .navbar {
+      background: rgba(255, 255, 255, 0.97);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      padding: 15px 0;
+      transition: all 0.3s;
+    }
+    .navbar-brand img { height: 50px; }
+    .nav-link {
+      color: var(--kc-dark) !important;
+      font-weight: 600;
+      margin: 0 10px;
+      transition: color 0.3s;
+      font-size: 0.95rem;
+    }
+    .nav-link:hover { color: var(--kc-teal) !important; }
+    .btn-donate {
+      background: var(--kc-purple);
+      color: #fff !important;
+      border-radius: 30px;
+      padding: 10px 25px;
+      font-weight: 700;
+      transition: background 0.3s;
+    }
+    .btn-donate:hover { background: var(--kc-teal); }
+
+    .page-header {
+      background: linear-gradient(135deg, rgba(98,50,124,0.9) 0%, rgba(50,123,131,0.85) 100%), url('images/medical-header-bg.jpg') center/cover no-repeat;
+      padding: 120px 0 70px;
+      color: #fff;
+      text-align: center;
+    }
+    .page-header h1 { font-weight: 700; font-size: 3rem; }
+
+    section { padding: 80px 0; }
+    .section-title { text-align: center; margin-bottom: 60px; }
+    .section-title h2 {
+      font-weight: 700;
+      font-size: 2.5rem;
+      color: var(--kc-dark);
+      position: relative;
+      display: inline-block;
+    }
+    .section-title h2:after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 4px;
+      background: var(--kc-teal);
+      margin: 15px auto 0;
+    }
+    .section-title p { color: #666; margin-top: 15px; font-size: 1.1rem; }
+
+    .info-card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 35px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+      height: 100%;
+      margin-bottom: 30px;
+    }
+    .info-card h4 { font-weight: 700; color: var(--kc-purple); margin-bottom: 20px; }
+    .info-card p, .info-card li { color: #555; }
+
+    .quote-box {
+      background: var(--kc-light);
+      border-left: 6px solid var(--kc-purple);
+      padding: 30px;
+      margin: 30px 0;
+      border-radius: 0 15px 15px 0;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    }
+    .quote-box p { font-style: italic; }
+    .quote-box .attribution { font-weight: 700; color: var(--kc-teal); margin-top: 10px; font-style: normal; }
+
+    .btn-outline-purple {
+      border: 2px solid var(--kc-purple);
+      color: var(--kc-purple);
+      border-radius: 30px;
+      padding: 12px 30px;
+      font-weight: 600;
+      transition: all 0.3s;
+      display: inline-block;
+      text-decoration: none;
+    }
+    .btn-outline-purple:hover { background: var(--kc-purple); color: #fff; }
+
+    .img-info {
+      width: 100%;
+      border-radius: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background: var(--kc-dark);
+      color: #ccc;
+      padding: 60px 0 20px;
+    }
+    footer h5 { color: #fff; font-weight: 700; margin-bottom: 25px; }
+    footer a { color: #ccc; text-decoration: none; }
+    footer a:hover { color: var(--kc-teal); }
+    .footer-logo { font-size: 1.8rem; font-weight: 700; color: #fff; }
+    .footer-links li { list-style: none; margin-bottom: 10px; }
+    .social-icons a {
+      display: inline-block;
+      width: 40px;
+      height: 40px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 50%;
+      text-align: center;
+      line-height: 40px;
+      margin-right: 8px;
+      transition: background 0.3s;
+    }
+    .social-icons a:hover { background: var(--kc-teal); }
+
+    @media (max-width: 768px) {
+      .page-header h1 { font-size: 2.2rem; }
+    }
+    /* ── Hamburger Icon Color ── */
+.navbar-toggler {
+  border: 2px solid var(--kc-teal) !important;
+  padding: 8px 10px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+.navbar-toggler:hover {
+  background: var(--kc-light);
+}
+
+/* Custom hamburger icon lines */
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30' viewBox='0 0 30 30'%3e%3cpath stroke='%23327b83' stroke-linecap='round' stroke-miterlimit='10' stroke-width='3' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+/* ── Mobile Menu Dropdown Styling ── */
+@media (max-width: 991px) {
+  .navbar-collapse {
+    background: linear-gradient(135deg, rgba(98,50,124,0.97) 0%, rgba(50,123,131,0.95) 100%);
+    border-radius: 0 0 20px 20px;
+    padding: 20px;
+    margin-top: 10px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  }
+
+  /* White text for all nav links on mobile */
+  .navbar-collapse .nav-link {
+    color: #fff !important;
+    font-size: 1.05rem;
+    padding: 10px 15px !important;
+    border-radius: 10px;
+    transition: background 0.3s;
+  }
+  .navbar-collapse .nav-link:hover {
+    background: rgba(255,255,255,0.15);
+    color: #fff !important;
+  }
+
+  /* Dropdown toggles */
+  .navbar-collapse .dropdown-toggle {
+    color: #fff !important;
+  }
+
+  /* Dropdown menus on mobile */
+  .navbar-collapse .dropdown-menu {
+    background: rgba(255,255,255,0.1);
+    border: none;
+    border-radius: 10px;
+    padding: 8px 0;
+    margin-left: 10px;
+    backdrop-filter: blur(4px);
+  }
+  .navbar-collapse .dropdown-item {
+    color: #fff !important;
+    padding: 8px 20px;
+    font-weight: 500;
+  }
+  .navbar-collapse .dropdown-item:hover {
+    background: rgba(255,255,255,0.2);
+    color: #fff !important;
+  }
+
+  /* Donate button on mobile */
+  .navbar-nav .btn-donate {
+    background: #fff;
+    color: var(--kc-purple) !important;
+    margin-top: 10px;
+    text-align: center;
+    display: block;
+    font-weight: 700;
+  }
+  .navbar-nav .btn-donate:hover {
+    background: #f0e6f5;
+    color: var(--kc-purple) !important;
+  }
+
+  /* Active nav link */
+  .navbar-collapse .nav-link.active,
+  .navbar-collapse .nav-item.active .nav-link {
+    background: rgba(255,255,255,0.2);
+    font-weight: 700;
+  }
+}
+
+/* ── Desktop Dropdown Hover ── */
+@media (min-width: 992px) {
+  .dropdown-menu {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 10px 0;
+    margin-top: 10px;
+    background: #fff;
+  }
+  .dropdown-item {
+    padding: 8px 25px;
+    font-weight: 500;
+    transition: all 0.2s;
+  }
+  .dropdown-item:hover {
+    background: var(--kc-light);
+    color: var(--kc-purple);
+  }
+}
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/kcct-logo.png" alt="KCCT" style="height: 50px;">
+      </a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto align-items-center">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+  
+          <!-- About Us Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              About
+            </a>
+            <div class="dropdown-menu" aria-labelledby="aboutDropdown">
+              <a class="dropdown-item" href="about.html">About Us</a>
+              <a class="dropdown-item" href="about.html#reports">Annual Reports</a>
+              <a class="dropdown-item" href="about.html#financials">Audited Financials</a>
+              <a class="dropdown-item" href="about.html#governance">Governance</a>
+            </div>
+          </li>
+  
+          <!-- Our Work Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="workDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              Our Work
+            </a>
+            <div class="dropdown-menu" aria-labelledby="workDropdown">
+              <a class="dropdown-item" href="programs.html">All Programmes</a>
+              <a class="dropdown-item" href="impact.html">Impact & Stats</a>
+              <a class="dropdown-item" href="patient-advocacy.html">Patient Advocacy</a>
+            </div>
+          </li>
+  
+          <!-- Get Involved Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="involvedDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              Get Involved
+            </a>
+            <div class="dropdown-menu" aria-labelledby="involvedDropdown">
+              <a class="dropdown-item" href="donate.html">Donate</a>
+              <a class="dropdown-item" href="partners.html">Partners</a>
+              <a class="dropdown-item" href="contact.html#volunteer">Volunteer</a>
+            </div>
+          </li>
+  
+          <!-- Media Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="mediaDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              Media
+            </a>
+            <div class="dropdown-menu" aria-labelledby="mediaDropdown">
+              <a class="dropdown-item" href="news.html">News & Initiatives</a>
+              <a class="dropdown-item" href="medical-info.html">Medical Info</a>
+              <a class="dropdown-item" href="gallery.html">Gallery <span class="badge badge-pill ml-1" style="background:var(--kc-teal); font-size:0.65rem;">Soon</span></a>
+            </div>
+          </li>
+  
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+  
+          <li class="nav-item ml-2">
+            <a class="btn btn-donate" href="donate.html">Donate</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- PAGE HEADER -->
+  <div class="page-header" data-aos="fade-in">
+    <div class="container">
+      <h1>Understanding Cervical Cancer</h1>
+      <p class="lead">Clear, accurate information because knowledge saves lives.</p>
+    </div>
+  </div>
+
+  <!-- INTRODUCTION -->
+  <section data-aos="fade-up">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-4">
+          <img src="images/anatomy.png" alt="Anatomy illustration of cervix" class="img-info">
+        </div>
+        <div class="col-lg-6">
+          <h2 style="font-weight:700; color:var(--kc-purple);">What is Cervical Cancer?</h2>
+          <p>Cervical cancer is a disease in which cells in the cervix (the lower part of the uterus that connects to the vagina) grow out of control. Almost all cervical cancers are caused by persistent infection with high‑risk types of the <strong>human papillomavirus (HPV)</strong>, a very common virus transmitted through sexual contact.</p>
+          <p>It is one of the most preventable and treatable forms of cancer, provided it is detected early. Yet it remains the second most common cancer among women in Kenya, largely due to late diagnosis.</p>
+          <div class="quote-box">
+            <p>"Cervical cancer is a preventable disease. It is also curable if detected early and adequately treated. Yet it is the fourth most common cancer among women globally."</p>
+            <div class="attribution">– World Health Organization (WHO), 2022</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HPV AND ITS ROLE -->
+  <section style="background: #f9f5fc;" data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>HPV: The Virus Behind Almost All Cases</h2>
+      </div>
+      <div class="row">
+        <div class="col-lg-6">
+          <p>Human papillomavirus (HPV) is a group of more than 200 related viruses. More than 40 types are transmitted through direct sexual contact. Among these, at least 14 high‑risk types can cause cervical cancer. Two types, HPV 16 and HPV 18, are responsible for about 70% of cervical cancers and precancerous cervical lesions worldwide.</p>
+          <p>Most people with HPV never develop symptoms or health problems. The immune system clears the virus naturally within 1‑2 years. However, when high‑risk HPV persists for many years, it can lead to cell changes that eventually become cancerous.</p>
+          <div class="quote-box">
+            <p>"Persistent infection with high‑risk HPV types is the necessary cause of cervical cancer. HPV types 16 and 18 account for approximately 70% of cervical cancers worldwide."</p>
+            <div class="attribution">– International Agency for Research on Cancer (IARC), WHO</div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <img src="images/hpv.png" alt="HPV virus illustration" class="img-info">
+          <div class="info-card mt-3">
+            <h4>How Do You Get HPV?</h4>
+            <ul>
+              <li>HPV is spread through skin‑to‑skin genital contact.</li>
+              <li>You can have HPV even if years have passed since your last sexual encounter.</li>
+              <li>Condoms reduce but do not fully eliminate the risk.</li>
+              <li>HPV can be passed even when an infected person has no signs or symptoms.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREVENTION: VACCINATION AND SCREENING -->
+  <section data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>Prevention: The Two Best Tools</h2>
+        <p>Cervical cancer can be prevented by vaccination and regular screening. Both are simple and effective.</p>
+      </div>
+      <div class="row">
+        <div class="col-md-6 mb-4" data-aos="zoom-in">
+          <div class="info-card">
+            <h4><i class="fa fa-medkit mr-2"></i>HPV Vaccination</h4>
+            <p>The HPV vaccine protects against the high‑risk types of HPV that cause most cervical cancers. It is most effective when given before exposure to the virus, ideally to girls aged 9–14 years. In Kenya, the government provides the vaccine free to all 10‑year‑old girls.</p>
+            <p><strong>Two doses</strong> are recommended for girls under 15, given six months apart. Older adolescents and young women may need three doses.</p>
+            <div class="quote-box mt-3">
+              <p>"The HPV vaccine is safe and effective. It can prevent up to 90% of cervical cancers if given before exposure to the virus."</p>
+              <div class="attribution">– Centers for Disease Control and Prevention (CDC)</div>
+            </div>
+            <a href="https://www.who.int/news-room/fact-sheets/detail/cervical-cancer" target="_blank" class="btn-outline-purple btn-sm mt-2">WHO Fact Sheet →</a>
+          </div>
+        </div>
+        <div class="col-md-6 mb-4" data-aos="zoom-in" data-aos-delay="100">
+          <div class="info-card">
+            <h4><i class="fa fa-stethoscope mr-2"></i>Cervical Cancer Screening</h4>
+            <p>Screening can detect precancerous changes in the cervix before they develop into cancer. For women aged 30–49, screening every 3‑5 years is recommended. Several methods are available:</p>
+            <ul>
+              <li><strong>VIA (Visual Inspection with Acetic Acid):</strong> A simple, low‑cost test using vinegar. Results are immediate.</li>
+              <li><strong>HPV DNA Test:</strong> Detects high‑risk HPV directly. More accurate; can be done every 5‑10 years.</li>
+              <li><strong>Pap Smear (Cytology):</strong> Looks for abnormal cells. Requires laboratory processing.</li>
+            </ul>
+            <p>At KCCT, we primarily use VIA and HPV testing in our mobile camps because they are quick, affordable, and don't require a lab.</p>
+            <div class="quote-box mt-3">
+              <p>"Screening and treatment of precancerous lesions is a cost‑effective way to prevent cervical cancer."</p>
+              <div class="attribution">– Kenya Ministry of Health, National Cancer Control Strategy</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIGNS & SYMPTOMS -->
+  <section style="background: #eef7f8;" data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>Signs and Symptoms</h2>
+        <p>Early cervical cancer often has no symptoms, which is why screening is critical. As the disease progresses, these signs may appear:</p>
+      </div>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="info-card text-center">
+            <i class="fa fa-tint fa-3x mb-3" style="color:var(--kc-teal);"></i>
+            <h5>Abnormal Vaginal Bleeding</h5>
+            <p>Bleeding between periods, after intercourse, or after menopause. Any unexpected bleeding should be checked.</p>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="info-card text-center">
+            <i class="fa fa-female fa-3x mb-3" style="color:var(--kc-teal);"></i>
+            <h5>Unusual Vaginal Discharge</h5>
+            <p>Watery, pink, or foul‑smelling discharge can be a warning sign, especially if it persists.</p>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="info-card text-center">
+            <i class="fa fa-heartbeat fa-3x mb-3" style="color:var(--kc-teal);"></i>
+            <h5>Pelvic Pain or Pain During Intercourse</h5>
+            <p>Pain in the lower belly or during sex that does not go away should be evaluated by a healthcare provider.</p>
+          </div>
+        </div>
+      </div>
+      <div class="quote-box text-center">
+        <p>"The most common early symptom of cervical cancer is abnormal vaginal bleeding. However, many women with early cervical cancer have no symptoms at all – hence the critical importance of screening."</p>
+        <div class="attribution">– American Cancer Society</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TREATMENT OPTIONS -->
+  <section data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>Treatment: From Precancer to Cancer</h2>
+      </div>
+      <div class="row">
+        <div class="col-lg-6 mb-4">
+          <div class="info-card">
+            <h4>For Precancerous Lesions</h4>
+            <p>If screening finds precancerous changes (CIN), treatment is simple, quick, and often done in one visit:</p>
+            <ul>
+              <li><strong>Cryotherapy:</strong> Freezing the abnormal cells with a cold probe.</li>
+              <li><strong>Thermal Ablation:</strong> Using heat to destroy the abnormal tissue.</li>
+              <li><strong>LEEP (Loop Electrosurgical Excision Procedure):</strong> A thin wire loop removes the affected area under local anaesthesia.</li>
+            </ul>
+            <p>These procedures are safe, preserve fertility, and have a cure rate of over 90% when the lesion is caught early.</p>
+          </div>
+        </div>
+        <div class="col-lg-6 mb-4">
+          <div class="info-card">
+            <h4>For Invasive Cervical Cancer</h4>
+            <p>If cancer has developed, treatment depends on the stage. Options include:</p>
+            <ul>
+              <li><strong>Surgery:</strong> Hysterectomy (removal of the uterus) or more extensive surgery for advanced disease.</li>
+              <li><strong>Radiation Therapy:</strong> Often combined with chemotherapy for locally advanced cancer.</li>
+              <li><strong>Chemotherapy:</strong> Used alone or with radiation for advanced or recurrent cancer.</li>
+              <li><strong>Palliative Care:</strong> For advanced cases, to manage pain and improve quality of life.</li>
+            </ul>
+            <p><strong>Survival rates are high when diagnosed early.</strong> The 5‑year survival rate for localised cervical cancer is over 90%.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATISTICS AND KENYAN CONTEXT -->
+  <section style="background: #f9f5fc;" data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>Cervical Cancer in Kenya: The Numbers</h2>
+      </div>
+      <div class="row">
+        <div class="col-md-3 col-6 mb-4">
+          <div class="info-card text-center">
+            <div style="font-size:3rem; font-weight:700; color:var(--kc-purple);">5,250</div>
+            <p>New cases diagnosed annually</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6 mb-4">
+          <div class="info-card text-center">
+            <div style="font-size:3rem; font-weight:700; color:var(--kc-purple);">3,286</div>
+            <p>Deaths per year</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6 mb-4">
+          <div class="info-card text-center">
+            <div style="font-size:3rem; font-weight:700; color:var(--kc-purple);">9</div>
+            <p>Women die every day</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6 mb-4">
+          <div class="info-card text-center">
+            <div style="font-size:3rem; font-weight:700; color:var(--kc-purple);">80%</div>
+            <p>Diagnosed at late stage</p>
+          </div>
+        </div>
+      </div>
+      <div class="quote-box text-center">
+        <p>"In Kenya, cervical cancer is the second most common cancer among women, and the leading cause of cancer‑related deaths. Only about 14% of eligible women have ever been screened."</p>
+        <div class="attribution">– Kenya Ministry of Health, STEPs Survey & National Cancer Registry</div>
+      </div>
+      <p class="text-center mt-3">Our work is urgent. Every woman we screen and every girl we vaccinate brings us closer to eliminating this disease.</p>
+    </div>
+  </section>
+
+  <!-- MYTHS VS FACTS -->
+  <section data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>Common Myths & Facts</h2>
+      </div>
+      <div class="row">
+        <div class="col-md-6 mb-4">
+          <div class="p-4 bg-white rounded-3 shadow-sm">
+            <h5>Myth: Cervical cancer is a death sentence.</h5>
+            <p><strong>Fact:</strong> It is one of the most preventable and treatable cancers. When caught early, the cure rate is above 90%.</p>
+          </div>
+        </div>
+        <div class="col-md-6 mb-4">
+          <div class="p-4 bg-white rounded-3 shadow-sm">
+            <h5>Myth: Only women who have multiple sexual partners get cervical cancer.</h5>
+            <p><strong>Fact:</strong> Any woman who has ever been sexually active can get HPV and therefore cervical cancer. It only takes one partner.</p>
+          </div>
+        </div>
+        <div class="col-md-6 mb-4">
+          <div class="p-4 bg-white rounded-3 shadow-sm">
+            <h5>Myth: The HPV vaccine is dangerous or causes infertility.</h5>
+            <p><strong>Fact:</strong> The vaccine has been thoroughly tested and proven safe. It does not cause infertility. Over 270 million doses have been given worldwide.</p>
+          </div>
+        </div>
+        <div class="col-md-6 mb-4">
+          <div class="p-4 bg-white rounded-3 shadow-sm">
+            <h5>Myth: If I feel fine, I don't need screening.</h5>
+            <p><strong>Fact:</strong> Precancerous changes and early cancer often have no symptoms. Screening is the only way to detect them early.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXTERNAL RESOURCES -->
+  <section style="background: #eef7f8;" data-aos="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2>Learn More from Trusted Sources</h2>
+      </div>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="info-card text-center">
+            <h5>World Health Organization</h5>
+            <p>Comprehensive fact sheets and global strategy for cervical cancer elimination.</p>
+            <a href="https://www.who.int/health-topics/cervical-cancer" target="_blank" class="btn-outline-purple btn-sm">Visit WHO →</a>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="info-card text-center">
+            <h5>CDC – Cervical Cancer</h5>
+            <p>US Centers for Disease Control, with clear patient resources.</p>
+            <a href="https://www.cdc.gov/cancer/cervical/" target="_blank" class="btn-outline-purple btn-sm">Visit CDC →</a>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="info-card text-center">
+            <h5>Kenya Ministry of Health</h5>
+            <p>National guidelines, cancer registry data, and vaccination programme details.</p>
+            <a href="https://www.health.go.ke/" target="_blank" class="btn-outline-purple btn-sm">Visit MOH →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <section class="text-center" data-aos="zoom-in">
+    <div class="container">
+      <h2 style="font-weight:700;">Get Screened. Get Vaccinated. Spread the Word.</h2>
+      <p class="lead">Knowledge is the first step. Action is the next. Use this information to protect yourself and the women around you.</p>
+      <a href="contact.html" class="btn-donate btn-lg mr-2">Find a Screening Camp</a>
+      <a href="donate.html" class="btn-outline-purple">Support Our Work</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <a href="index.html" class="footer-logo">KCCT</a>
+          <p class="mt-3">Kenya Cervical Cancer Trust is a charitable trust dedicated to eliminating cervical cancer in Kenya. Saving women’s lives, one screening at a time.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fa fa-facebook"></i></a>
+            <a href="#"><i class="fa fa-twitter"></i></a>
+            <a href="#"><i class="fa fa-linkedin"></i></a>
+            <a href="#"><i class="fa fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="col-md-2 mb-4">
+          <h5>Quick Links</h5>
+          <ul class="footer-links list-unstyled">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="programs.html">Our Work</a></li>
+            <li><a href="impact.html">Impact</a></li>
+            <li><a href="partners.html">Partners</a></li>
+            <li><a href="patient-advocacy.html">Patient Advocacy</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h5>Transparency</h5>
+          <ul class="footer-links list-unstyled">
+            <li><a href="about.html#reports">Annual Reports</a></li>
+            <li><a href="about.html#financials">Audited Financials</a></li>
+            <li><a href="about.html#governance">Governance</a></li>
+            <li><a href="about.html#strategy">Strategic Plan</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h5>Contact Us</h5>
+          <p><i class="fa fa-map-marker mr-2"></i>Merchant Square Riverside Drive, Block D 5th Floor<br>P.O Box 748-00517, Nairobi</p>
+          <p><i class="fa fa-envelope mr-2"></i>info@kenyacervicalcancertrust.org</p>
+          <p><i class="fa fa-phone mr-2"></i>+254 726 619 362</p>
+        </div>
+      </div>
+      <hr style="border-color: rgba(255,255,255,0.1);">
+      <div class="text-center">
+        <small>© 2026 Kenya Cervical Cancer Trust. All rights reserved. | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Use</a></small>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+  <script src="js/bootstrap.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 800, once: true });
+  </script>
+</body>
+</html>
